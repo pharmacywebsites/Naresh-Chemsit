@@ -130,7 +130,28 @@
       margin: 0 auto;
     }
 
-    /* Three.js Background Canvas */
+    /* Three.js Background Canvas with Calm Sea-Mist Clinical Studio Backdrop */
+    body {
+      background:
+        radial-gradient(700px 520px at 74% 46%, rgba(11, 110, 121, 0.15) 0%, rgba(11, 110, 121, 0.04) 50%, transparent 75%),
+        radial-gradient(460px 360px at 88% 78%, rgba(217, 79, 61, 0.13) 0%, transparent 66%),
+        radial-gradient(500px 400px at 12% 24%, rgba(53, 165, 174, 0.12) 0%, transparent 66%),
+        linear-gradient(180deg, #f3fafb 0%, #e4f3f5 62%, #d5ebee 100%);
+      background-attachment: fixed;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      background-image: radial-gradient(rgba(11, 110, 121, 0.11) 1px, transparent 1px);
+      background-size: 28px 28px;
+      -webkit-mask-image: radial-gradient(ellipse 84% 78% at 68% 48%, rgba(0, 0, 0, 0.75) 0%, transparent 78%);
+      mask-image: radial-gradient(ellipse 84% 78% at 68% 48%, rgba(0, 0, 0, 0.75) 0%, transparent 78%);
+    }
+
     #stage {
       position: fixed;
       inset: 0;
@@ -409,15 +430,109 @@
     }
 
     .scene-card {
+      position: relative;
+      overflow: hidden;
       width: 100%;
       max-width: 472px;
-      padding: 26px 24px;
+      padding: 28px 26px;
       background: rgba(255, 255, 255, 0.88);
-      backdrop-filter: blur(18px) saturate(160%);
-      -webkit-backdrop-filter: blur(18px) saturate(160%);
-      border: 1px solid rgba(205, 231, 234, 0.92);
+      backdrop-filter: blur(20px) saturate(175%);
+      -webkit-backdrop-filter: blur(20px) saturate(175%);
+      border: 1px solid rgba(205, 231, 234, 0.96);
       border-radius: var(--r-card);
       box-shadow: var(--shadow-card), inset 0 1px 0 rgba(255, 255, 255, 0.96);
+    }
+
+    .scene-card::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--teal) 0%, var(--coral) 100%);
+    }
+
+    .scene-hero {
+      position: relative;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+      padding-bottom: 108px;
+    }
+
+    .hero-dock {
+      display: none;
+    }
+
+    @media (min-width: 768px) {
+      .hero-dock {
+        position: absolute;
+        left: max(20px, env(safe-area-inset-left, 0px));
+        right: max(20px, env(safe-area-inset-right, 0px));
+        bottom: 24px;
+        max-width: 1120px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        background: rgba(255, 255, 255, 0.84);
+        backdrop-filter: blur(18px) saturate(175%);
+        -webkit-backdrop-filter: blur(18px) saturate(175%);
+        border: 1px solid rgba(205, 231, 234, 0.96);
+        border-radius: var(--r-card);
+        box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.96), 0 14px 36px rgba(7, 47, 54, 0.09);
+        overflow: hidden;
+      }
+
+      .hero-dock-item {
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+        padding: 13px 18px;
+        border-right: 1px solid var(--border);
+        color: var(--ink);
+        text-decoration: none;
+        background: transparent;
+        border-top: 0;
+        border-bottom: 0;
+        border-left: 0;
+        font: inherit;
+        text-align: left;
+        cursor: pointer;
+        transition: background-color 160ms var(--ease-out);
+      }
+
+      .hero-dock-item:last-child {
+        border-right: 0;
+      }
+
+      .hero-dock-label {
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: var(--slate);
+      }
+
+      .hero-dock-val {
+        font-size: 14px;
+        font-weight: 700;
+        color: var(--ink);
+        font-variant-numeric: tabular-nums;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+
+      .hero-dock-item.is-action .hero-dock-val {
+        color: var(--teal);
+      }
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .hero-dock-item:hover {
+        background: rgba(11, 110, 121, 0.05);
+      }
     }
 
     .scene-card h1,
@@ -1613,6 +1728,11 @@
         padding-right: 6vw;
       }
 
+      .scene.scene-hero {
+        align-items: flex-start;
+        justify-content: center;
+      }
+
       .scene-card {
         padding: 36px;
       }
@@ -1711,7 +1831,7 @@
 
   <main id="main-content">
     <div id="top" class="scenes-wrap">
-      <section class="scene gutter" data-scene="0">
+      <section class="scene scene-hero gutter" data-scene="0">
         <div class="scene-card">
           <h1>Your Sadar Bazar chemist</h1>
           <p>Near Jai Hind Hotel, Agra Cantt. A familiar counter for regular, chronic, and urgent prescriptions.</p>
@@ -1719,6 +1839,24 @@
             <a class="btn primary" href="#ask">Start refill note</a>
             <a class="btn" href="#stock">Check stock</a>
           </div>
+        </div>
+        <div class="hero-dock" aria-label="Store quick facts">
+          <a class="hero-dock-item" href="tel:+919219618860">
+            <span class="hero-dock-label">Refill line</span>
+            <span class="hero-dock-val">+91 92196 18860</span>
+          </a>
+          <div class="hero-dock-item" style="cursor: default;">
+            <span class="hero-dock-label">Location</span>
+            <span class="hero-dock-val">Sadar Bazar, Agra Cantt</span>
+          </div>
+          <div class="hero-dock-item" style="cursor: default;">
+            <span class="hero-dock-label">Care focus</span>
+            <span class="hero-dock-val">Chronic &amp; weekly refills</span>
+          </div>
+          <button class="hero-dock-item is-action" type="button" data-open-qr>
+            <span class="hero-dock-label">Counter card</span>
+            <span class="hero-dock-val">Preview QR standee</span>
+          </button>
         </div>
       </section>
 
@@ -1764,24 +1902,34 @@
         <div>
           <div class="cred-grid">
             <div class="cred-tile">
-              <span class="cred-key">Area</span>
-              <span class="cred-val">Sadar Bazar, Agra Cantt</span>
-              <span class="status-pill ok">Public listing</span>
+              <span class="cred-key">Firm Name &amp; Area</span>
+              <span class="cred-val">Naresh Chemist</span>
+              <span class="status-pill ok">Sadar Bazar, Agra Cantt</span>
             </div>
             <div class="cred-tile">
-              <span class="cred-key">Proprietor</span>
+              <span class="cred-key">Proprietor / Entity</span>
               <span class="cred-val">Pending verification</span>
               <span class="status-pill pending">Owner to confirm</span>
             </div>
             <div class="cred-tile">
-              <span class="cred-key">Drug Licence Number</span>
+              <span class="cred-key">Drug Licence (Form 20 / 21)</span>
               <span class="cred-val">Pending verification</span>
-              <span class="status-pill pending">Owner to confirm</span>
+              <span class="status-pill pending">No. &amp; validity date</span>
             </div>
             <div class="cred-tile">
-              <span class="cred-key">Registered Pharmacist &amp; Hours</span>
+              <span class="cred-key">GSTIN</span>
               <span class="cred-val">Pending verification</span>
-              <span class="status-pill pending">Call to confirm</span>
+              <span class="status-pill pending">15-digit registration</span>
+            </div>
+            <div class="cred-tile">
+              <span class="cred-key">Registered Pharmacist</span>
+              <span class="cred-val">Pending verification</span>
+              <span class="status-pill pending">Name, UPPC reg. &amp; photo</span>
+            </div>
+            <div class="cred-tile">
+              <span class="cred-key">Hours &amp; Stock Stamp</span>
+              <span class="cred-val">Call to confirm timings</span>
+              <span class="status-pill pending">Preview: 29 Dec 2026</span>
             </div>
           </div>
           <div class="cred-actions">
@@ -2234,7 +2382,7 @@
 
         var R;
         try {
-          R = new THREE.WebGLRenderer({ canvas: stageEl, antialias: true });
+          R = new THREE.WebGLRenderer({ canvas: stageEl, antialias: true, alpha: true });
         } catch (err) {
           stageEl.hidden = true;
           startFallbackLoop();
@@ -2249,7 +2397,7 @@
         R.shadowMap.type = T.PCFSoftShadowMap;
 
         var S = new T.Scene();
-        S.background = new T.Color(0xffffff);
+        R.setClearColor(0x000000, 0);
         var cam = new T.PerspectiveCamera(32, 1, 0.1, 100);
         S.add(new T.HemisphereLight(0xffffff, 0xc9d0de, 0.62));
         var sun = new T.DirectionalLight(0xffffff, 0.5);
