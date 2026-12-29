@@ -1,97 +1,2872 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
-<title>Naresh Chemist</title>
-<meta name="claude:viewport-fit-sides" content="cover">
-<meta name="claude:search" content="Website preview for Naresh Chemist in Sadar Bazar, Agra Cantt. A 3D weekly pill organiser opens and fills while scrolling, with a WhatsApp refill note for regular medicines. White, teal and coral.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Figtree:wght@400;700&display=swap">
-<style>:root{--ink:#08343a;--soft:#46666b;--main:#0b7480;--pop:#e85d4a;--line:#d5ecee;--tint:#f2fafb;--head:'Sora',sans-serif;--body:'Figtree',sans-serif;--r:10px;color-scheme:light}
-body{background:#fff;color:var(--ink);font:400 17px/1.55 var(--body)}
-#stage{position:fixed;inset:0;width:100%;height:100%}
-header,main,footer{position:relative;z-index:1}
-.g{padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:3;display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:space-between;align-items:center;padding-block:10px;background:rgba(255,255,255,.95);border-bottom:1px solid var(--line)}
-header strong{font:800 19px var(--head)}
-nav{display:flex;gap:8px}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border-radius:var(--r);border:1.5px solid var(--main);background:#fff;color:var(--main);font:700 15px var(--body);text-decoration:none;cursor:pointer;transition:transform .2s}
-.btn:hover{transform:translateY(-2px)}.btn.fill{background:var(--main);color:#fff}
-:focus-visible{outline:3px solid var(--pop);outline-offset:2px}
-.scene{min-height:100vh;min-height:100svh;box-sizing:border-box;display:flex;align-items:flex-end;padding-block:24px}
-.card{max-width:470px;width:100%;box-sizing:border-box;padding:24px;background:rgba(255,255,255,.92);border:1px solid var(--line);border-radius:var(--r);box-shadow:0 20px 55px rgba(20,30,60,.12);backdrop-filter:blur(8px)}
-@media(max-width:859px){.scene{min-height:calc(100vh - 115px);min-height:calc(100svh - 115px);padding-block:16px}}
-@media(min-width:860px){.scene{min-height:calc(100svh - 68px);align-items:center;padding-left:7vw}.card{padding:36px}}
-h1,h2{font-family:var(--head);margin:0 0 14px;line-height:1.08;text-wrap:balance}h1{font-size:clamp(36px,5vw,60px)}h2{font-size:clamp(29px,3.6vw,42px)}
-p{margin:0 0 18px;color:var(--soft)}.row{display:flex;flex-wrap:wrap;gap:10px}
-.band{background:#fff;padding-block:64px}.band.tint{background:var(--tint)}
-.wrap{max-width:1040px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:40px}
-.wrap>*{min-width:0}
-label{display:block;font-weight:700;font-size:14px;margin-bottom:12px}
-input,textarea,select{display:block;width:100%;box-sizing:border-box;margin-top:4px;padding:11px 12px;font:16px var(--body);color:var(--ink);background:#fff;border:1px solid #6b7489;border-radius:var(--r)}
-dt{font-weight:700}dd{margin:0 0 12px;padding-bottom:10px;border-bottom:1px solid var(--line);color:var(--soft)}dl{margin:0}
-.tel{font:800 30px var(--head);user-select:all;margin-bottom:12px}
-ul.items{padding:0;list-style:none;margin:0 0 16px}ul.items li{display:flex;justify-content:space-between;gap:12px;align-items:center;border-bottom:1px solid var(--line);padding:8px 0;overflow-wrap:anywhere}
-footer{background:var(--tint);padding-block:28px;font-size:14px;color:var(--soft);border-top:1px solid var(--line)}
-@media(prefers-reduced-motion:reduce){.btn{transition:none}}
-#about,#stock,#ask,#contact{scroll-margin-top:110px}
-.stock{max-width:820px;margin:0 auto}.stock>label{max-width:420px}
-.tw{margin-top:16px;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff;box-shadow:0 18px 50px rgba(20,30,60,.08)}
-table{width:100%;border-collapse:collapse;text-align:left}
-thead th{background:var(--main);color:#fff;font-size:15px;padding:14px 16px}
-tbody th,td{padding:13px 16px;border-top:1px solid var(--line)}
-tbody tr:nth-child(even){background:var(--tint)}
-small{display:block;font-weight:400;font-size:13px;color:var(--soft)}
-td{width:1%;white-space:nowrap}time{font-size:14px;color:var(--soft);font-variant-numeric:tabular-nums}
-.st{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:99px;font-size:13px;font-weight:700;background:#dcf0e5;color:#0d5c3f}
-.st::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}.st.out{background:#fdeae7;color:#a12f22}
-@media(max-width:600px){header nav{width:100%;gap:6px}header nav .btn{flex:1 1 auto;padding:0 5px;font-size:13px;white-space:nowrap}thead th{font-size:12px;padding:12px 8px}tbody th,td{padding:11px 8px}tbody th{font-size:14px}.st{font-size:11px;padding:3px 6px;gap:4px}time{font-size:12px}}
-</style>
-<canvas id="stage" aria-hidden="true"></canvas>
-<header class="g"><strong>Naresh Chemist</strong><nav aria-label="Main"><a class="btn" href="#about">About</a><a class="btn" href="#stock">Check stock</a><a class="btn fill" href="#ask">Refill note</a><a class="btn" href="#contact">Contact</a></nav></header>
-<main><section class="scene g"><div class="card"><h1>Your Sadar Bazar chemist</h1><p>Naresh Chemist, near Jai Hind Hotel, Agra Cantt. A familiar counter for prescriptions.</p><a class="btn fill" href="#ask">Send a refill note</a></div></section><section class="scene g"><div class="card"><h2>Medicines you take every week</h2><p>For long-term prescriptions, tell us a few days before you run out.</p></div></section><section class="scene g"><div class="card"><h2>Checked against your prescription</h2><p>Bring or show your prescription. The pharmacist checks it before dispensing.</p></div></section><section class="scene g"><div class="card"><h2>Ready for the week ahead</h2><p>Send your note, then call to confirm availability and pickup time.</p><a class="btn fill" href="#ask">Prepare my note</a></div></section>
-<section class="band tint g" id="about"><div class="wrap"><div><h2>About us</h2><p>A long-standing pharmacy in Sadar Bazar for regular and urgent prescriptions. This page keeps the address and number in one place for repeat customers.</p></div><dl><dt>Area</dt><dd>Sadar Bazar, Agra Cantt</dd><dt>Proprietor</dt><dd>Added after confirmation</dd><dt>Drug licence number</dt><dd>Added after verification</dd><dt>Registered pharmacist</dt><dd>Added after verification</dd><dt>Opening hours</dt><dd>Call to confirm</dd></dl></div></section>
-<section class="band g" id="stock"><div class="stock"><h2>Medicine stock</h2><p>Sample list for preview. This is not the store's actual stock.</p><label>Search medicines<input id="find" type="search"></label><p id="none" role="status" hidden>No medicine in this sample list matches.</p><div class="tw"><table><thead><tr><th scope="col">Medicine</th><th scope="col">Availability</th><th scope="col">Last updated</th></tr></thead><tbody><tr><th scope="row">Metformin 500 mg<small>Diabetes. Prescription needed</small></th><td><span class="st">In stock</span></td><td><time datetime="2026-12-29">29 Dec 2026</time></td></tr><tr><th scope="row">Glimepiride 2 mg<small>Diabetes. Prescription needed</small></th><td><span class="st">In stock</span></td><td><time datetime="2026-12-28">28 Dec 2026</time></td></tr><tr><th scope="row">Amlodipine 5 mg<small>Blood pressure. Prescription needed</small></th><td><span class="st">In stock</span></td><td><time datetime="2026-12-29">29 Dec 2026</time></td></tr><tr><th scope="row">Telmisartan 40 mg<small>Blood pressure. Prescription needed</small></th><td><span class="st">In stock</span></td><td><time datetime="2026-12-27">27 Dec 2026</time></td></tr><tr><th scope="row">Atorvastatin 10 mg<small>Cholesterol. Prescription needed</small></th><td><span class="st out">Out of stock</span></td><td><time datetime="2026-12-24">24 Dec 2026</time></td></tr><tr><th scope="row">Levothyroxine 50 mcg<small>Thyroid. Prescription needed</small></th><td><span class="st">In stock</span></td><td><time datetime="2026-12-28">28 Dec 2026</time></td></tr><tr><th scope="row">Pantoprazole 40 mg<small>Acidity. Prescription needed</small></th><td><span class="st">In stock</span></td><td><time datetime="2026-12-29">29 Dec 2026</time></td></tr><tr><th scope="row">Paracetamol 500 mg<small>Fever and pain</small></th><td><span class="st">In stock</span></td><td><time datetime="2026-12-29">29 Dec 2026</time></td></tr><tr><th scope="row">Cetirizine 10 mg<small>Allergy</small></th><td><span class="st">In stock</span></td><td><time datetime="2026-12-27">27 Dec 2026</time></td></tr><tr><th scope="row">ORS sachet<small>Oral rehydration salts</small></th><td><span class="st">In stock</span></td><td><time datetime="2026-12-28">28 Dec 2026</time></td></tr><tr><th scope="row">Calcium with vitamin D3<small>Supplement</small></th><td><span class="st">In stock</span></td><td><time datetime="2026-12-26">26 Dec 2026</time></td></tr><tr><th scope="row">Vitamin B complex<small>Supplement</small></th><td><span class="st out">Out of stock</span></td><td><time datetime="2026-12-23">23 Dec 2026</time></td></tr></tbody></table></div></div></section>
-<section class="band tint g" id="ask"><div class="wrap"><div><h2>Refill note</h2><p>This prepares a WhatsApp message for your regular medicines. Nothing is sent until you press send, and nothing is reserved until the store confirms.</p></div>
-<form id="f"><label>Your name<input id="a" required autocomplete="name"></label><label>Medicines and strengths<textarea id="b" rows="3" required></textarea></label><label>When will you run out?<input id="c" type="date"></label><button class="btn fill" type="submit">Prepare message</button><p><a class="btn" id="wa" target="_blank" rel="noopener" hidden>Open WhatsApp</a></p><textarea id="out" rows="3" aria-label="Phone number" readonly hidden></textarea></form></div></section>
-<section class="band g" id="contact"><div class="wrap"><div><h2>Visit or call</h2><p>832/839 A, near Jai Hind Hotel, Sadar Bazar, Agra Cantt, Idgah Colony, Agra, Uttar Pradesh 282001</p><div class="tel">+91 92196 18860</div><div class="row"><button class="btn fill" id="call" type="button">Copy number</button><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Naresh+Chemist+near+Jai+Hind+Hotel+Sadar+Bazar+Agra+Cantt" target="_blank" rel="noopener">Get directions</a></div></div></div></section>
-</main>
-<footer class="g">Design preview. Store details come from public directory listings and need the owner's confirmation. Illustrations are not photos of the store.</footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-<script>const TEL='+919219618860',FLOOR=-1.6,DIST=12.5,FIT=0.95,CAMY=6.7;
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Naresh Chemist | Sadar Bazar, Agra Cantt Pharmacy</title>
+  <meta name="description" content="Naresh Chemist in Sadar Bazar, Agra Cantt, near Jai Hind Hotel. A long-standing pharmacy for regular, chronic, and urgent prescriptions. Prepare a WhatsApp refill note and reminder.">
+  <meta name="theme-color" content="#0b6e79">
+  <meta property="og:title" content="Naresh Chemist | Sadar Bazar, Agra Cantt">
+  <meta property="og:description" content="Regular, chronic, and urgent prescriptions in Sadar Bazar, Agra Cantt. Prepare a WhatsApp refill note and personal calendar reminder.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_IN">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Figtree:wght@400;500;600;700&display=swap">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Pharmacy",
+    "name": "Naresh Chemist",
+    "description": "Long-standing pharmacy in Sadar Bazar for regular, chronic, and urgent prescriptions.",
+    "telephone": "+91 92196 18860",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "832/839 A, near Jai Hind Hotel, Sadar Bazar, Agra Cantt, Idgah Colony",
+      "addressLocality": "Agra",
+      "addressRegion": "Uttar Pradesh",
+      "postalCode": "282001",
+      "addressCountry": "IN"
+    },
+    "hasMap": "https://www.google.com/maps/search/?api=1&query=Naresh+Chemist+near+Jai+Hind+Hotel+Sadar+Bazar+Agra+Cantt"
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --mist: #f0f9fa;
+      --mist-deep: #e3f2f4;
+      --ink: #072f36;
+      --slate: #416167;
+      --placeholder: #547278;
+      --teal: #0b6e79;
+      --teal-dark: #08545d;
+      --teal-soft: #e0f1f3;
+      --coral: #d94f3d;
+      --coral-text: #b33626;
+      --coral-soft: #fcebe8;
+      --border: #cde7ea;
+      --border-strong: #94bec4;
+      --ok-bg: #dcf2e8;
+      --ok-ink: #0b5839;
+      --out-bg: #fcebe8;
+      --out-ink: #9e2c1f;
+      --pending-bg: #edf4f5;
+      --pending-ink: #38555b;
+      --font-head: 'Sora', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-body: 'Figtree', -apple-system, BlinkMacSystemFont, sans-serif;
+      --r-card: 12px;
+      --r-input: 10px;
+      --r-pill: 999px;
+      --header-h: 68px;
+      --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+      --shadow-card: 0 22px 54px -14px rgba(7, 47, 54, 0.14), 0 4px 14px -4px rgba(7, 47, 54, 0.06);
+      --shadow-soft: 0 12px 32px -12px rgba(7, 47, 54, 0.1);
+      color-scheme: light;
+    }
 
-const $=id=>document.getElementById(id);
-function copy(text,btn){const fail=()=>{$('out').hidden=false;$('out').value=text;$('out').select();btn.textContent='Select and copy below'};navigator.clipboard?navigator.clipboard.writeText(text).then(()=>btn.textContent='Copied',fail):fail()}
-$('call').onclick=e=>{const b=e.currentTarget,f=()=>{getSelection().selectAllChildren(document.querySelector('.tel'));b.textContent='Number selected'};navigator.clipboard?navigator.clipboard.writeText(TEL).then(()=>b.textContent='Copied',f):f()};
-(function(){
-if(!window.THREE)return;let R;try{R=new THREE.WebGLRenderer({canvas:$('stage'),antialias:true})}catch(e){$('stage').hidden=true;return}
-const T=THREE,still=matchMedia('(prefers-reduced-motion: reduce)');
-R.setPixelRatio(Math.min(devicePixelRatio,1.75));R.outputEncoding=T.sRGBEncoding;R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;
-const S=new T.Scene();S.background=new T.Color(0xffffff);const cam=new T.PerspectiveCamera(32,1,.1,100);
-S.add(new T.HemisphereLight(0xffffff,0xc9d0de,.62));const sun=new T.DirectionalLight(0xffffff,.5);sun.position.set(5,9,7);sun.castShadow=true;sun.shadow.mapSize.set(1024,1024);Object.assign(sun.shadow.camera,{left:-9,right:9,top:9,bottom:-9});S.add(sun);
-const col=c=>new T.Color(c).convertSRGBToLinear();
-const mat=(c,r=.45,m=0,x={})=>new T.MeshStandardMaterial(Object.assign({color:col(c),roughness:r,metalness:m},x));
-function mesh(g,m,p,x=0,y=0,z=0){const o=new T.Mesh(g,m);o.position.set(x,y,z);o.castShadow=o.receiveShadow=true;p.add(o);return o}
-function canvasTex(w,h,draw){const c=document.createElement('canvas');c.width=w;c.height=h;draw(c.getContext('2d'));const t=new T.CanvasTexture(c);t.encoding=T.sRGBEncoding;t.anisotropy=8;return t}
-const floor=mesh(new T.PlaneGeometry(80,80),new T.ShadowMaterial({opacity:.1}),S,0,FLOOR,0);floor.rotation.x=-Math.PI/2;floor.castShadow=false;
-const ease=k=>k<=0?0:k>=1?1:k*k*(3-2*k);
-const g=new T.Group();S.add(g);const days=['MON','TUE','WED','THU','FRI','SAT','SUN'],tone=['#0b7480','#1c8d98','#35a5ae','#5bbcc3','#86d0d5','#e85d4a','#f08a7b'];
-const lids=[],pills=[];
-days.forEach((d,i)=>{const c=new T.Group();c.position.set((i-3)*1.02,0,0);g.add(c);const m=mat(tone[i],.35),w=mat('#f4fbfc',.4);
-mesh(new T.BoxGeometry(.94,.12,1.5),m,c,0,-.5,0);[[-.44,0,.06,1.5],[.44,0,.06,1.5]].forEach(a=>mesh(new T.BoxGeometry(a[2],.55,a[3]),m,c,a[0],-.22,a[1]));[-.72,.72].forEach(z=>mesh(new T.BoxGeometry(.94,.55,.06),m,c,0,-.22,z));
-const h=new T.Group();h.position.set(0,.09,-.75);c.add(h);const lm=new T.MeshPhysicalMaterial({color:col(tone[i]),roughness:.15,clearcoat:1,transparent:true,opacity:.72});mesh(new T.BoxGeometry(.94,.1,1.5),lm,h,0,0,.75);
-const tx=new T.Mesh(new T.PlaneGeometry(.8,.4),new T.MeshBasicMaterial({transparent:true,map:canvasTex(256,128,x=>{x.fillStyle='#fff';x.font='800 76px sans-serif';x.textAlign='center';x.textBaseline='middle';x.fillText(d,128,68)})}));tx.rotation.x=-Math.PI/2;tx.position.set(0,.056,.75);h.add(tx);lids.push(h);
-[['#ffffff',-.18,-.3],['#e85d4a',.16,.05],['#f7c948',-.1,.38]].forEach((a,j)=>{const p=new T.Group();if(j===1){const cm=mat(a[0],.25),wm=mat('#ffffff',.25);[[1,cm],[-1,wm]].forEach(([s,mm])=>{mesh(new T.CylinderGeometry(.13,.13,.22,24),mm,p,0,s*.11,0);mesh(new T.SphereGeometry(.13,24,16),mm,p,0,s*.22,0)});p.rotation.z=1.4}else mesh(new T.CylinderGeometry(.19,.19,.11,32),mat(a[0],.4),p);c.add(p);pills.push({p,x:a[1],z:a[2],i,j})})});
-function update(p,t){pills.forEach(o=>{const n=o.i*3+o.j,e=ease((p-1)*1.6-n/36);o.p.position.set(o.x,-.3+(1-e)*(3+(n*7%11)*.22)+(e<1?Math.sin(t*1.4+n)*.12*(1-e):0),o.z);o.p.visible=p>.55;o.p.rotation.x=(1-e)*(n+t*.6)});
-lids.forEach((l,i)=>{const open=ease(p*1.6-i*.08),shut=ease((p-2.3)*1.7-i*.06);l.rotation.x=-1.9*open*(1-shut)});
-g.rotation.y=-.42+Math.sin(t*.3)*.1+ease(p-2)*.42}
-const scenes=[...document.querySelectorAll('.scene')];let w,h,cur=0,last=0,px=0;
-function size(){w=innerWidth;h=innerHeight;R.setSize(w,h,false);cam.aspect=w/h;w>=860?cam.setViewOffset(w,h,-w*.21,0,w,h):cam.setViewOffset(w,h,0,h*.19,w,h);cam.updateProjectionMatrix()}
-addEventListener('resize',size);size();addEventListener('pointermove',e=>px=e.clientX/innerWidth-.5);
-function target(){const c=scrollY+h/2,mid=s=>s.offsetTop+s.offsetHeight/2;let i=0;while(i<scenes.length-1&&c>mid(scenes[i+1]))i++;if(i>=scenes.length-1)return i;return i+ease((c-mid(scenes[i]))/(mid(scenes[i+1])-mid(scenes[i])))}
-function frame(ms){const t=ms/1000,q=still.matches,dt=Math.min(.5,t-(last||t));last=t;cur+=(target()-cur)*(q?1:1-Math.exp(-dt*5));
-const usable=(w>=860?w*.52:w)/h,d=DIST*Math.max(1,FIT/usable);
-cam.position.set((q?0:px)*2.5,CAMY*d/DIST,d);cam.lookAt(0,0,0);update(cur,q?0:t);R.render(S,cam);requestAnimationFrame(frame)}
-requestAnimationFrame(frame);
-})();
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
 
-$('f').onsubmit=e=>{e.preventDefault();$('wa').href='https://wa.me/919219618860?text='+encodeURIComponent('Hello Naresh Chemist, I need a refill.\nName: '+$('a').value+'\nMedicines: '+$('b').value+($('c').value?'\nI run out on: '+$('c').value:''));$('wa').hidden=false};$('f').oninput=()=>$('wa').hidden=true;
-$('find').oninput=e=>{const v=e.target.value.trim().toLowerCase();let n=0;document.querySelectorAll('tbody tr').forEach(r=>{r.hidden=!r.cells[0].textContent.toLowerCase().includes(v);if(!r.hidden)n++});$('none').hidden=n>0};</script>
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: calc(var(--header-h) + 20px + env(safe-area-inset-top, 0px));
+    }
 
-</body></html>
+    body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font: 400 16px/1.6 var(--font-body);
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      overflow-x: hidden;
+    }
+
+    [hidden]:not([hidden="until-found"]) {
+      display: none !important;
+    }
+
+    img {
+      max-width: 100%;
+    }
+
+    button, input, textarea, select {
+      font-family: inherit;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--coral);
+      outline-offset: 2px;
+    }
+
+    .skip-link {
+      position: fixed;
+      left: 16px;
+      top: -64px;
+      z-index: 100;
+      padding: 10px 16px;
+      border-radius: var(--r-card);
+      background: var(--ink);
+      color: #ffffff;
+      font-weight: 700;
+      text-decoration: none;
+      transition: transform 180ms var(--ease-out);
+    }
+
+    .skip-link:focus {
+      top: 12px;
+    }
+
+    .gutter {
+      padding-left: max(20px, env(safe-area-inset-left, 0px));
+      padding-right: max(20px, env(safe-area-inset-right, 0px));
+    }
+
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+    }
+
+    /* Three.js Background Canvas */
+    #stage {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+      pointer-events: none;
+      opacity: 1;
+      transition: opacity 250ms var(--ease-out);
+    }
+
+    #stage.is-dimmed {
+      opacity: 0;
+    }
+
+    /* Translucent Sticky Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      height: calc(var(--header-h) + env(safe-area-inset-top, 0px));
+      padding-top: env(safe-area-inset-top, 0px);
+      background: rgba(255, 255, 255, 0.78);
+      backdrop-filter: blur(20px) saturate(180%);
+      -webkit-backdrop-filter: blur(20px) saturate(180%);
+      border-bottom: 1px solid rgba(205, 231, 234, 0.9);
+      transition: background-color 220ms var(--ease-out), border-color 220ms var(--ease-out);
+    }
+
+    .header-inner {
+      max-width: 1180px;
+      height: var(--header-h);
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--ink);
+      font: 700 18px/1 var(--font-head);
+      letter-spacing: -0.025em;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .brand-mark {
+      width: 32px;
+      height: 32px;
+      border-radius: 9px;
+      background: var(--teal);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      flex-shrink: 0;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.28);
+    }
+
+    .brand-mark::before,
+    .brand-mark::after {
+      content: "";
+      position: absolute;
+      background: #ffffff;
+      border-radius: 2px;
+    }
+
+    .brand-mark::before {
+      width: 14px;
+      height: 4px;
+    }
+
+    .brand-mark::after {
+      width: 4px;
+      height: 14px;
+    }
+
+    .brand-dot {
+      position: absolute;
+      right: 3px;
+      top: 3px;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--coral);
+    }
+
+    .main-nav {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+    }
+
+    .nav-link {
+      display: inline-flex;
+      align-items: center;
+      height: 38px;
+      padding: 0 13px;
+      border-radius: var(--r-card);
+      color: var(--slate);
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: color 180ms var(--ease-out), background-color 180ms var(--ease-out), transform 140ms var(--ease-out);
+    }
+
+    .nav-link:active {
+      transform: scale(0.97);
+    }
+
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      height: 38px;
+      padding: 0 15px;
+      border-radius: var(--r-card);
+      background: var(--teal);
+      color: #ffffff;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      font-variant-numeric: tabular-nums;
+      transition: background-color 180ms var(--ease-out), transform 140ms var(--ease-out);
+    }
+
+    .nav-cta:active {
+      transform: scale(0.97);
+    }
+
+    .progress-track {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -1px;
+      height: 2px;
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    .progress-bar {
+      width: 100%;
+      height: 100%;
+      transform-origin: left center;
+      transform: scaleX(0);
+      background: linear-gradient(90deg, var(--teal) 0%, #2b99a5 65%, var(--coral) 100%);
+      will-change: transform;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 46px;
+      padding: 0 20px;
+      border-radius: var(--r-card);
+      border: 1.5px solid var(--teal);
+      background: #ffffff;
+      color: var(--teal);
+      font: 600 15px/1 var(--font-body);
+      text-decoration: none;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background-color 180ms var(--ease-out), border-color 180ms var(--ease-out), color 180ms var(--ease-out), transform 140ms var(--ease-out);
+    }
+
+    .btn:active {
+      transform: scale(0.97);
+    }
+
+    .btn.primary {
+      background: var(--teal);
+      border-color: var(--teal);
+      color: #ffffff;
+    }
+
+    .btn.coral {
+      background: var(--coral-text);
+      border-color: var(--coral-text);
+      color: #ffffff;
+    }
+
+    .btn.subtle {
+      background: var(--mist);
+      border-color: var(--border);
+      color: var(--ink);
+    }
+
+    .btn.sm {
+      min-height: 36px;
+      padding: 0 13px;
+      font-size: 13px;
+      border-width: 1px;
+    }
+
+    .btn svg {
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+    }
+
+    /* Scene Rail (Desktop dots only, zero numbers) */
+    .scene-rail {
+      position: fixed;
+      right: max(22px, env(safe-area-inset-right, 0px));
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 15;
+      display: none;
+      flex-direction: column;
+      gap: 12px;
+      padding: 10px 7px;
+      border-radius: var(--r-pill);
+      background: rgba(255, 255, 255, 0.72);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(205, 231, 234, 0.9);
+      box-shadow: 0 8px 24px -8px rgba(7, 47, 54, 0.14);
+      opacity: 1;
+      transition: opacity 220ms var(--ease-out), transform 220ms var(--ease-out);
+    }
+
+    .scene-rail.is-hidden {
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(-50%) translateX(8px);
+    }
+
+    .rail-dot {
+      width: 9px;
+      height: 9px;
+      padding: 0;
+      border: 0;
+      border-radius: var(--r-pill);
+      background: #9ec5ca;
+      cursor: pointer;
+      transition: background-color 200ms var(--ease-out), height 220ms var(--ease-out), transform 140ms var(--ease-out);
+    }
+
+    .rail-dot:active {
+      transform: scale(0.9);
+    }
+
+    .rail-dot[aria-current="true"] {
+      height: 24px;
+      background: var(--teal);
+    }
+
+    /* Main Layout */
+    main, footer {
+      position: relative;
+      z-index: 2;
+    }
+
+    /* Scroll Scenes */
+    .scenes-wrap {
+      position: relative;
+    }
+
+    .scene {
+      min-height: calc(100svh - var(--header-h));
+      min-height: calc(100dvh - var(--header-h));
+      display: flex;
+      align-items: flex-end;
+      padding-top: 24px;
+      padding-bottom: 32px;
+    }
+
+    .scene-card {
+      width: 100%;
+      max-width: 472px;
+      padding: 26px 24px;
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(18px) saturate(160%);
+      -webkit-backdrop-filter: blur(18px) saturate(160%);
+      border: 1px solid rgba(205, 231, 234, 0.92);
+      border-radius: var(--r-card);
+      box-shadow: var(--shadow-card), inset 0 1px 0 rgba(255, 255, 255, 0.96);
+    }
+
+    .scene-card h1,
+    .scene-card h2 {
+      font-family: var(--font-head);
+      margin: 0 0 12px;
+      line-height: 1.08;
+      letter-spacing: -0.025em;
+      color: var(--ink);
+      text-wrap: balance;
+    }
+
+    .scene-card h1 {
+      font-size: clamp(32px, 4.4vw, 52px);
+      font-weight: 800;
+    }
+
+    .scene-card h2 {
+      font-size: clamp(26px, 3.3vw, 38px);
+      font-weight: 700;
+    }
+
+    .scene-card p {
+      margin: 0 0 20px;
+      font-size: 16px;
+      line-height: 1.58;
+      color: var(--slate);
+    }
+
+    .scene-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    /* Reading Bands */
+    .band {
+      position: relative;
+      background: var(--bg);
+      padding-block: 76px;
+      border-top: 1px solid var(--border);
+    }
+
+    .band.mist {
+      background: var(--mist);
+    }
+
+    .section-head {
+      margin-bottom: 24px;
+    }
+
+    .section-title {
+      font-family: var(--font-head);
+      font-size: clamp(26px, 3.2vw, 36px);
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      line-height: 1.12;
+      margin: 0 0 10px;
+      color: var(--ink);
+      text-wrap: balance;
+    }
+
+    .section-lead {
+      margin: 0;
+      color: var(--slate);
+      max-width: 60ch;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 36px;
+      align-items: start;
+    }
+
+    /* About: Focus Chips & 2x2 Credentials */
+    .chip-label {
+      display: block;
+      margin: 26px 0 10px;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      color: var(--slate);
+    }
+
+    .focus-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .focus-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      min-height: 38px;
+      padding: 0 14px;
+      border-radius: var(--r-pill);
+      border: 1px solid var(--border-strong);
+      background: #ffffff;
+      color: var(--ink);
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 180ms var(--ease-out), border-color 180ms var(--ease-out), color 180ms var(--ease-out), transform 140ms var(--ease-out);
+    }
+
+    .focus-chip::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--teal);
+    }
+
+    .focus-chip.accent::before {
+      background: var(--coral);
+    }
+
+    .focus-chip:active {
+      transform: scale(0.97);
+    }
+
+    .cred-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .cred-tile {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--r-card);
+      padding: 18px;
+      box-shadow: 0 6px 20px -14px rgba(7, 47, 54, 0.14);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+      min-height: 118px;
+    }
+
+    .cred-key {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      color: var(--slate);
+    }
+
+    .cred-val {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--ink);
+      line-height: 1.4;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      align-self: flex-start;
+      padding: 3px 10px;
+      border-radius: var(--r-pill);
+      font-size: 12px;
+      font-weight: 700;
+      line-height: 1.4;
+    }
+
+    .status-pill::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: currentColor;
+      flex-shrink: 0;
+    }
+
+    .status-pill.ok {
+      background: var(--ok-bg);
+      color: var(--ok-ink);
+    }
+
+    .status-pill.out {
+      background: var(--out-bg);
+      color: var(--out-ink);
+    }
+
+    .status-pill.pending {
+      background: var(--pending-bg);
+      color: var(--pending-ink);
+    }
+
+    .cred-actions {
+      margin-top: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .cred-note {
+      font-size: 13px;
+      color: var(--slate);
+    }
+
+    /* Stock Catalogue */
+    .sample-banner {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 13px;
+      margin-bottom: 18px;
+      border-radius: var(--r-pill);
+      background: var(--coral-soft);
+      color: var(--coral-text);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .sample-banner::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: currentColor;
+      flex-shrink: 0;
+    }
+
+    .stock-controls {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .filter-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-height: 36px;
+      padding: 0 13px;
+      border-radius: var(--r-pill);
+      border: 1px solid var(--border-strong);
+      background: #ffffff;
+      color: var(--ink);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      font-variant-numeric: tabular-nums;
+      transition: background-color 180ms var(--ease-out), border-color 180ms var(--ease-out), color 180ms var(--ease-out), transform 140ms var(--ease-out);
+    }
+
+    .filter-pill:active {
+      transform: scale(0.97);
+    }
+
+    .filter-pill[aria-pressed="true"] {
+      background: var(--teal);
+      border-color: var(--teal);
+      color: #ffffff;
+    }
+
+    .pill-count {
+      font-size: 12px;
+      opacity: 0.85;
+    }
+
+    .search-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .search-box {
+      position: relative;
+      flex: 1 1 280px;
+      max-width: 440px;
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 13px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 17px;
+      height: 17px;
+      color: var(--slate);
+      pointer-events: none;
+    }
+
+    .input,
+    .textarea,
+    .select {
+      display: block;
+      width: 100%;
+      padding: 11px 14px;
+      font-size: 15px;
+      line-height: 1.45;
+      color: var(--ink);
+      background: #ffffff;
+      border: 1.5px solid var(--border-strong);
+      border-radius: var(--r-input);
+      transition: border-color 180ms var(--ease-out), box-shadow 180ms var(--ease-out);
+    }
+
+    .input::placeholder,
+    .textarea::placeholder {
+      color: var(--placeholder);
+      opacity: 1;
+    }
+
+    .input:focus,
+    .textarea:focus,
+    .select:focus {
+      outline: none;
+      border-color: var(--teal);
+      box-shadow: 0 0 0 3px rgba(11, 110, 121, 0.16);
+    }
+
+    .search-input {
+      padding-left: 40px;
+      padding-right: 40px;
+      min-height: 44px;
+    }
+
+    .search-clear {
+      position: absolute;
+      right: 8px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 28px;
+      height: 28px;
+      border: 0;
+      border-radius: 50%;
+      background: var(--mist-deep);
+      color: var(--ink);
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: background-color 150ms var(--ease-out), transform 140ms var(--ease-out);
+    }
+
+    .search-clear:active {
+      transform: translateY(-50%) scale(0.92);
+    }
+
+    .result-meta {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--slate);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .focus-active-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: var(--r-pill);
+      background: var(--teal-soft);
+      color: var(--teal-dark);
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .focus-active-tag button {
+      border: 0;
+      background: transparent;
+      color: var(--teal-dark);
+      font-weight: 800;
+      font-size: 14px;
+      line-height: 1;
+      padding: 0 2px;
+      cursor: pointer;
+    }
+
+    .table-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--r-card);
+      overflow: hidden;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .table-scroll {
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+    }
+
+    thead th {
+      background: var(--teal);
+      color: #ffffff;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      padding: 13px 16px;
+      white-space: nowrap;
+    }
+
+    tbody th,
+    tbody td {
+      padding: 13px 16px;
+      border-top: 1px solid var(--border);
+      vertical-align: middle;
+    }
+
+    tbody tr:nth-child(even) {
+      background: #f8fcfd;
+    }
+
+    tbody th {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--ink);
+      min-width: 185px;
+    }
+
+    .med-meta {
+      display: block;
+      font-size: 13px;
+      font-weight: 400;
+      color: var(--slate);
+      margin-top: 2px;
+    }
+
+    tbody td.col-status,
+    tbody td.col-date,
+    tbody td.col-action {
+      width: 1%;
+      white-space: nowrap;
+    }
+
+    tbody td.col-date time {
+      font-size: 13px;
+      color: var(--slate);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .add-refill-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      min-height: 34px;
+      padding: 0 11px;
+      border-radius: var(--r-card);
+      border: 1px solid var(--teal);
+      background: #ffffff;
+      color: var(--teal);
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background-color 180ms var(--ease-out), color 180ms var(--ease-out), border-color 180ms var(--ease-out), transform 140ms var(--ease-out);
+    }
+
+    .add-refill-btn:active {
+      transform: scale(0.97);
+    }
+
+    .add-refill-btn.is-added {
+      background: var(--teal-soft);
+      border-color: var(--teal);
+      color: var(--teal-dark);
+    }
+
+    .empty-state {
+      padding: 36px 24px;
+      text-align: center;
+    }
+
+    .empty-state h3 {
+      margin: 0 0 8px;
+      font-family: var(--font-head);
+      font-size: 19px;
+      color: var(--ink);
+    }
+
+    .empty-state p {
+      margin: 0 auto 18px;
+      max-width: 44ch;
+      color: var(--slate);
+      font-size: 15px;
+    }
+
+    /* Refill Note & Reminder Builder */
+    .form-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--r-card);
+      padding: 24px;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .field {
+      margin-bottom: 16px;
+    }
+
+    .field-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .field label,
+    .field-label {
+      display: block;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+
+    .field-header label {
+      margin-bottom: 0;
+    }
+
+    .field-action {
+      border: 0;
+      background: transparent;
+      color: var(--teal);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      padding: 2px 4px;
+      border-radius: 6px;
+    }
+
+    .cycle-group {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    .cycle-btn {
+      min-height: 40px;
+      padding: 0 10px;
+      border-radius: var(--r-pill);
+      border: 1.5px solid var(--border-strong);
+      background: #ffffff;
+      color: var(--ink);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      font-variant-numeric: tabular-nums;
+      transition: background-color 180ms var(--ease-out), border-color 180ms var(--ease-out), color 180ms var(--ease-out), transform 140ms var(--ease-out);
+    }
+
+    .cycle-btn:active {
+      transform: scale(0.97);
+    }
+
+    .cycle-btn[aria-pressed="true"] {
+      background: var(--teal);
+      border-color: var(--teal);
+      color: #ffffff;
+    }
+
+    .form-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .form-actions .btn {
+      flex: 1 1 auto;
+    }
+
+    .form-disclaimer {
+      margin: 14px 0 0;
+      font-size: 13px;
+      color: var(--slate);
+      line-height: 1.5;
+    }
+
+    .preview-card {
+      margin-top: 20px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--r-card);
+      padding: 20px;
+      box-shadow: 0 6px 20px -14px rgba(7, 47, 54, 0.14);
+    }
+
+    .preview-title {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      color: var(--teal);
+      margin: 0 0 12px;
+    }
+
+    .reminder-stats {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .stat-box {
+      background: var(--mist);
+      border: 1px solid var(--border);
+      border-radius: var(--r-input);
+      padding: 12px;
+    }
+
+    .stat-label {
+      display: block;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--slate);
+      margin-bottom: 4px;
+    }
+
+    .stat-value {
+      display: block;
+      font-family: var(--font-head);
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--ink);
+      font-variant-numeric: tabular-nums;
+      line-height: 1.3;
+    }
+
+    .note-preview {
+      background: #f8fcfd;
+      border: 1px dashed var(--border-strong);
+      border-radius: var(--r-input);
+      padding: 12px 14px;
+      font-size: 14px;
+      color: var(--ink);
+      white-space: pre-wrap;
+      line-height: 1.55;
+      margin: 0 0 10px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .reminder-note {
+      margin: 0;
+      font-size: 12px;
+      color: var(--slate);
+    }
+
+    /* Contact Section */
+    .phone-display {
+      font-family: var(--font-head);
+      font-size: clamp(26px, 4vw, 34px);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      margin: 14px 0 18px;
+      font-variant-numeric: tabular-nums;
+      user-select: all;
+    }
+
+    .visit-card {
+      background: var(--mist);
+      border: 1px solid var(--border);
+      border-radius: var(--r-card);
+      padding: 24px;
+    }
+
+    .visit-card h3 {
+      margin: 0 0 14px;
+      font-family: var(--font-head);
+      font-size: 18px;
+      color: var(--ink);
+    }
+
+    .visit-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .visit-list li {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      color: var(--slate);
+      font-size: 15px;
+      line-height: 1.5;
+    }
+
+    .visit-list li::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      margin-top: 8px;
+      border-radius: 50%;
+      background: var(--teal);
+      flex-shrink: 0;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--mist);
+      border-top: 1px solid var(--border);
+      padding-block: 28px;
+      color: var(--slate);
+      font-size: 13px;
+      line-height: 1.6;
+    }
+
+    .footer-inner {
+      max-width: 1080px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px 24px;
+    }
+
+    .footer-brand {
+      font-family: var(--font-head);
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    /* Mobile Sticky Bottom Bar */
+    .mobile-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 40;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      padding: 8px max(12px, env(safe-area-inset-right, 0px)) calc(8px + env(safe-area-inset-bottom, 0px)) max(12px, env(safe-area-inset-left, 0px));
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(18px) saturate(180%);
+      -webkit-backdrop-filter: blur(18px) saturate(180%);
+      border-top: 1px solid var(--border);
+      box-shadow: 0 -6px 24px -10px rgba(7, 47, 54, 0.14);
+    }
+
+    .mobile-bar a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-height: 42px;
+      border-radius: var(--r-card);
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+      color: var(--ink);
+      background: var(--mist);
+      border: 1px solid var(--border);
+      transition: transform 140ms var(--ease-out), background-color 180ms var(--ease-out);
+    }
+
+    .mobile-bar a.primary-mobile {
+      background: var(--teal);
+      border-color: var(--teal);
+      color: #ffffff;
+    }
+
+    .mobile-bar a:active {
+      transform: scale(0.97);
+    }
+
+    .mobile-bar svg {
+      width: 16px;
+      height: 16px;
+    }
+
+    /* Accessible Sonner-style Toast */
+    .toast-region {
+      position: fixed;
+      left: 50%;
+      bottom: calc(74px + env(safe-area-inset-bottom, 0px));
+      transform: translateX(-50%);
+      z-index: 60;
+      pointer-events: none;
+      width: min(calc(100vw - 32px), 380px);
+      display: flex;
+      justify-content: center;
+    }
+
+    .toast {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 16px;
+      border-radius: var(--r-card);
+      background: var(--ink);
+      color: #ffffff;
+      font-size: 14px;
+      font-weight: 600;
+      line-height: 1.4;
+      box-shadow: 0 18px 40px -12px rgba(7, 47, 54, 0.42);
+      opacity: 0;
+      transform: translateY(10px) scale(0.97);
+      transition: opacity 200ms var(--ease-out), transform 220ms var(--ease-out);
+      pointer-events: auto;
+    }
+
+    .toast.is-open {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+
+    .toast-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #5ad1c6;
+      flex-shrink: 0;
+    }
+
+    .toast.is-error .toast-dot {
+      background: #ff8c7a;
+    }
+
+    /* QR Counter Standee Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 70;
+      background: rgba(7, 47, 54, 0.56);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      opacity: 0;
+      transition: opacity 200ms var(--ease-out);
+    }
+
+    .modal-backdrop.is-open {
+      opacity: 1;
+    }
+
+    .modal-dialog {
+      width: min(100%, 460px);
+      max-height: calc(100dvh - 40px);
+      overflow-y: auto;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--r-card);
+      padding: 22px;
+      box-shadow: 0 28px 70px -18px rgba(7, 47, 54, 0.35);
+      transform: translateY(8px) scale(0.97);
+      transition: transform 220ms var(--ease-out);
+    }
+
+    .modal-backdrop.is-open .modal-dialog {
+      transform: translateY(0) scale(1);
+    }
+
+    .modal-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .modal-head h2 {
+      margin: 0;
+      font-family: var(--font-head);
+      font-size: 18px;
+      color: var(--ink);
+    }
+
+    .icon-close {
+      width: 36px;
+      height: 36px;
+      border-radius: var(--r-card);
+      border: 1px solid var(--border);
+      background: var(--mist);
+      color: var(--ink);
+      font-size: 20px;
+      line-height: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: background-color 160ms var(--ease-out), transform 140ms var(--ease-out);
+    }
+
+    .icon-close:active {
+      transform: scale(0.95);
+    }
+
+    .standee-card {
+      border: 2px solid var(--teal);
+      border-radius: var(--r-card);
+      overflow: hidden;
+      background: #ffffff;
+      text-align: center;
+    }
+
+    .standee-top {
+      background: var(--teal);
+      color: #ffffff;
+      padding: 20px 18px 18px;
+      border-bottom: 4px solid var(--coral);
+    }
+
+    .standee-top h3 {
+      margin: 0 0 4px;
+      font-family: var(--font-head);
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+    }
+
+    .standee-top p {
+      margin: 0;
+      font-size: 13px;
+      font-weight: 600;
+      color: #e4f6f8;
+    }
+
+    .standee-body {
+      padding: 20px 18px;
+    }
+
+    .qr-frame {
+      width: 210px;
+      height: 210px;
+      margin: 0 auto 14px;
+      padding: 10px;
+      border: 1.5px solid var(--border);
+      border-radius: var(--r-card);
+      background: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .qr-frame img {
+      width: 190px;
+      height: 190px;
+      display: block;
+    }
+
+    .qr-fallback {
+      width: 190px;
+      height: 190px;
+      border: 1.5px dashed var(--border-strong);
+      border-radius: 8px;
+      background: var(--mist);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 14px;
+      gap: 6px;
+      color: var(--ink);
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .qr-fallback small {
+      color: var(--slate);
+      font-weight: 400;
+      font-size: 12px;
+      word-break: break-word;
+    }
+
+    .standee-cta {
+      margin: 0 0 12px;
+      font-family: var(--font-head);
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--teal);
+    }
+
+    .standee-phone {
+      font-family: var(--font-head);
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--ink);
+      font-variant-numeric: tabular-nums;
+      margin: 0 0 8px;
+    }
+
+    .standee-addr {
+      margin: 0;
+      font-size: 13px;
+      line-height: 1.5;
+      color: var(--slate);
+    }
+
+    .standee-legal {
+      margin: 14px 0 0;
+      font-size: 12px;
+      line-height: 1.5;
+      color: var(--slate);
+    }
+
+    .modal-actions {
+      display: flex;
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    .modal-actions .btn {
+      flex: 1 1 auto;
+    }
+
+    /* Hover rules strictly gated */
+    @media (hover: hover) and (pointer: fine) {
+      .nav-link:hover {
+        color: var(--ink);
+        background: var(--mist);
+      }
+
+      .nav-cta:hover {
+        background: var(--teal-dark);
+      }
+
+      .btn:hover {
+        background: var(--mist);
+        border-color: var(--teal-dark);
+      }
+
+      .btn.primary:hover {
+        background: var(--teal-dark);
+        border-color: var(--teal-dark);
+      }
+
+      .btn.coral:hover {
+        background: #962a1d;
+        border-color: #962a1d;
+      }
+
+      .btn.subtle:hover {
+        background: var(--mist-deep);
+        border-color: var(--border-strong);
+      }
+
+      .focus-chip:hover {
+        border-color: var(--teal);
+        background: var(--mist);
+      }
+
+      .filter-pill:hover {
+        border-color: var(--teal);
+      }
+
+      .filter-pill[aria-pressed="true"]:hover {
+        background: var(--teal-dark);
+        border-color: var(--teal-dark);
+      }
+
+      .add-refill-btn:hover {
+        background: var(--teal);
+        color: #ffffff;
+      }
+
+      .add-refill-btn.is-added:hover {
+        background: var(--teal);
+        color: #ffffff;
+      }
+
+      .cycle-btn:hover {
+        border-color: var(--teal);
+      }
+
+      .cycle-btn[aria-pressed="true"]:hover {
+        background: var(--teal-dark);
+        border-color: var(--teal-dark);
+      }
+
+      .field-action:hover {
+        background: var(--teal-soft);
+      }
+
+      .search-clear:hover {
+        background: var(--border);
+      }
+
+      .icon-close:hover {
+        background: var(--mist-deep);
+      }
+
+      .rail-dot:hover {
+        background: var(--coral);
+      }
+    }
+
+    /* Responsive Layout */
+    @media (min-width: 768px) {
+      .mobile-bar {
+        display: none;
+      }
+
+      .toast-region {
+        bottom: 24px;
+      }
+
+      .two-col {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+        gap: 48px;
+      }
+    }
+
+    @media (max-width: 767px) {
+      body {
+        padding-bottom: calc(64px + env(safe-area-inset-bottom, 0px));
+      }
+
+      .main-nav {
+        display: none;
+      }
+
+      .header-inner {
+        justify-content: space-between;
+      }
+
+      .band {
+        padding-block: 54px;
+      }
+
+      .cred-grid {
+        grid-template-columns: 1fr;
+      }
+
+      thead th,
+      tbody th,
+      tbody td {
+        padding: 11px 10px;
+      }
+
+      tbody th {
+        min-width: 140px;
+        font-size: 14px;
+      }
+
+      tbody td.col-date {
+        display: none;
+      }
+
+      thead th.col-date {
+        display: none;
+      }
+
+      .reminder-stats {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (min-width: 860px) {
+      .scene-rail {
+        display: flex;
+      }
+
+      .scene {
+        align-items: center;
+        padding-left: 6vw;
+        padding-right: 6vw;
+      }
+
+      .scene-card {
+        padding: 36px;
+      }
+    }
+
+    @media (prefers-reduced-transparency: reduce) {
+      .site-header,
+      .scene-card,
+      .scene-rail,
+      .mobile-bar {
+        background: #ffffff;
+        backdrop-filter: none;
+        -webkit-backdrop-filter: none;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
+    }
+
+    @media print {
+      body * {
+        visibility: hidden;
+      }
+
+      #qr-modal,
+      #qr-modal .modal-dialog,
+      #qr-modal .standee-card,
+      #qr-modal .standee-card * {
+        visibility: visible;
+      }
+
+      #qr-modal {
+        position: static;
+        background: #ffffff;
+        padding: 0;
+        opacity: 1 !important;
+      }
+
+      #qr-modal .modal-dialog {
+        box-shadow: none;
+        border: 0;
+        width: 100%;
+        max-width: 420px;
+        margin: 24px auto;
+        transform: none !important;
+      }
+
+      #qr-modal .modal-head,
+      #qr-modal .modal-actions,
+      #qr-modal .standee-legal {
+        display: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <canvas id="stage" aria-hidden="true"></canvas>
+
+  <header class="site-header gutter">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="Naresh Chemist home">
+        <span class="brand-mark" aria-hidden="true"><span class="brand-dot"></span></span>
+        <span>Naresh Chemist</span>
+      </a>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#stock">Stock</a>
+        <a class="nav-link" href="#ask">Refill note</a>
+        <a class="nav-link" href="#contact">Contact</a>
+        <a class="nav-cta" href="tel:+919219618860">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>+91 92196 18860</span>
+        </a>
+      </nav>
+    </div>
+    <div class="progress-track" aria-hidden="true">
+      <div class="progress-bar" id="progress-bar"></div>
+    </div>
+  </header>
+
+  <nav class="scene-rail" id="scene-rail" aria-label="Scroll scene navigation">
+    <button class="rail-dot" type="button" data-scene-index="0" aria-label="Overview" aria-current="true"></button>
+    <button class="rail-dot" type="button" data-scene-index="1" aria-label="Weekly medicines"></button>
+    <button class="rail-dot" type="button" data-scene-index="2" aria-label="Prescription check"></button>
+    <button class="rail-dot" type="button" data-scene-index="3" aria-label="Ready for refill"></button>
+  </nav>
+
+  <main id="main-content">
+    <div id="top" class="scenes-wrap">
+      <section class="scene gutter" data-scene="0">
+        <div class="scene-card">
+          <h1>Your Sadar Bazar chemist</h1>
+          <p>Near Jai Hind Hotel, Agra Cantt. A familiar counter for regular, chronic, and urgent prescriptions.</p>
+          <div class="btn-row">
+            <a class="btn primary" href="#ask">Start refill note</a>
+            <a class="btn" href="#stock">Check stock</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="scene gutter" data-scene="1">
+        <div class="scene-card">
+          <h2>Medicines you take every week</h2>
+          <p>For long-term prescriptions, share your list a few days before you run out so stock can be confirmed early.</p>
+        </div>
+      </section>
+
+      <section class="scene gutter" data-scene="2">
+        <div class="scene-card">
+          <h2>Checked against your prescription</h2>
+          <p>Bring or show your prescription at the counter. The pharmacist checks it before dispensing any medicine.</p>
+        </div>
+      </section>
+
+      <section class="scene gutter" data-scene="3">
+        <div class="scene-card">
+          <h2>Ready for the week ahead</h2>
+          <p>Prepare your WhatsApp refill note, then call the counter to confirm availability and pickup time.</p>
+          <div class="btn-row">
+            <a class="btn primary" href="#ask">Prepare my note</a>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section class="band mist gutter" id="about" data-solid="true">
+      <div class="container two-col">
+        <div>
+          <h2 class="section-title">A steady counter for ongoing care</h2>
+          <p class="section-lead">Naresh Chemist is a long-standing pharmacy in Sadar Bazar for regular, chronic, and urgent prescriptions. This page keeps the address, phone number, and refill note builder in one place for repeat customers.</p>
+          <span class="chip-label">Browse sample list by focus</span>
+          <div class="focus-chips" role="group" aria-label="Condition focus shortcuts">
+            <button class="focus-chip" type="button" data-focus-jump="diabetes" data-focus-label="Diabetes Care">Diabetes Care</button>
+            <button class="focus-chip" type="button" data-focus-jump="bp" data-focus-label="Blood Pressure">Blood Pressure</button>
+            <button class="focus-chip accent" type="button" data-focus-jump="thyroid-heart" data-focus-label="Thyroid &amp; Heart">Thyroid &amp; Heart</button>
+            <button class="focus-chip" type="button" data-focus-jump="everyday" data-focus-label="Everyday Relief">Everyday Relief</button>
+          </div>
+        </div>
+
+        <div>
+          <div class="cred-grid">
+            <div class="cred-tile">
+              <span class="cred-key">Area</span>
+              <span class="cred-val">Sadar Bazar, Agra Cantt</span>
+              <span class="status-pill ok">Public listing</span>
+            </div>
+            <div class="cred-tile">
+              <span class="cred-key">Proprietor</span>
+              <span class="cred-val">Pending verification</span>
+              <span class="status-pill pending">Owner to confirm</span>
+            </div>
+            <div class="cred-tile">
+              <span class="cred-key">Drug Licence Number</span>
+              <span class="cred-val">Pending verification</span>
+              <span class="status-pill pending">Owner to confirm</span>
+            </div>
+            <div class="cred-tile">
+              <span class="cred-key">Registered Pharmacist &amp; Hours</span>
+              <span class="cred-val">Pending verification</span>
+              <span class="status-pill pending">Call to confirm</span>
+            </div>
+          </div>
+          <div class="cred-actions">
+            <button class="btn subtle sm" type="button" data-open-qr>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+              <span>Preview QR standee</span>
+            </button>
+            <span class="cred-note">Printable counter card for repeat patients.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band gutter" id="stock" data-solid="true">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">Sample medicine stock</h2>
+          <div class="sample-banner">Sample preview list only, not actual store stock</div>
+          <p class="section-lead">Search or filter these 12 example items to test adding medicines directly to your refill note. Call +91 92196 18860 to confirm current availability.</p>
+        </div>
+
+        <div class="stock-controls">
+          <div class="filter-pills" role="group" aria-label="Filter medicines" id="filter-pills">
+            <button class="filter-pill" type="button" data-filter="all" aria-pressed="true">All <span class="pill-count" data-count="all">12</span></button>
+            <button class="filter-pill" type="button" data-filter="in" aria-pressed="false">In stock <span class="pill-count" data-count="in">10</span></button>
+            <button class="filter-pill" type="button" data-filter="out" aria-pressed="false">Out of stock <span class="pill-count" data-count="out">2</span></button>
+            <button class="filter-pill" type="button" data-filter="diabetes" aria-pressed="false">Diabetes <span class="pill-count" data-count="diabetes">2</span></button>
+            <button class="filter-pill" type="button" data-filter="bp-heart" aria-pressed="false">BP &amp; Heart <span class="pill-count" data-count="bp-heart">3</span></button>
+            <button class="filter-pill" type="button" data-filter="thyroid-acidity" aria-pressed="false">Thyroid &amp; Acidity <span class="pill-count" data-count="thyroid-acidity">2</span></button>
+            <button class="filter-pill" type="button" data-filter="everyday" aria-pressed="false">Everyday <span class="pill-count" data-count="everyday">5</span></button>
+          </div>
+
+          <div class="search-row">
+            <div class="search-box">
+              <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+              <input class="input search-input" id="stock-search" type="search" placeholder="Search medicine or condition..." aria-label="Search sample medicines">
+              <button class="search-clear" id="search-clear" type="button" aria-label="Clear search" hidden>&times;</button>
+            </div>
+            <div class="result-meta">
+              <span id="result-count" role="status" aria-live="polite">Showing 12 of 12 sample items</span>
+              <span class="focus-active-tag" id="focus-tag" hidden>
+                <span id="focus-tag-text"></span>
+                <button type="button" id="focus-tag-clear" aria-label="Clear focus filter">&times;</button>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <div class="table-card">
+          <div class="table-scroll">
+            <table id="stock-table">
+              <thead>
+                <tr>
+                  <th scope="col">Medicine</th>
+                  <th scope="col">Availability</th>
+                  <th scope="col" class="col-date">Last updated</th>
+                  <th scope="col">Refill</th>
+                </tr>
+              </thead>
+              <tbody id="stock-body">
+                <tr data-name="Metformin 500 mg" data-status="in" data-cat="diabetes" data-focus="diabetes">
+                  <th scope="row">Metformin 500 mg<span class="med-meta">Diabetes. Prescription needed</span></th>
+                  <td class="col-status"><span class="status-pill ok">In stock</span></td>
+                  <td class="col-date"><time datetime="2026-12-29">29 Dec 2026</time></td>
+                  <td class="col-action"><button class="add-refill-btn" type="button" data-add-med="Metformin 500 mg">+ Refill</button></td>
+                </tr>
+                <tr data-name="Glimepiride 2 mg" data-status="in" data-cat="diabetes" data-focus="diabetes">
+                  <th scope="row">Glimepiride 2 mg<span class="med-meta">Diabetes. Prescription needed</span></th>
+                  <td class="col-status"><span class="status-pill ok">In stock</span></td>
+                  <td class="col-date"><time datetime="2026-12-28">28 Dec 2026</time></td>
+                  <td class="col-action"><button class="add-refill-btn" type="button" data-add-med="Glimepiride 2 mg">+ Refill</button></td>
+                </tr>
+                <tr data-name="Amlodipine 5 mg" data-status="in" data-cat="bp-heart" data-focus="bp">
+                  <th scope="row">Amlodipine 5 mg<span class="med-meta">Blood pressure. Prescription needed</span></th>
+                  <td class="col-status"><span class="status-pill ok">In stock</span></td>
+                  <td class="col-date"><time datetime="2026-12-29">29 Dec 2026</time></td>
+                  <td class="col-action"><button class="add-refill-btn" type="button" data-add-med="Amlodipine 5 mg">+ Refill</button></td>
+                </tr>
+                <tr data-name="Telmisartan 40 mg" data-status="in" data-cat="bp-heart" data-focus="bp">
+                  <th scope="row">Telmisartan 40 mg<span class="med-meta">Blood pressure. Prescription needed</span></th>
+                  <td class="col-status"><span class="status-pill ok">In stock</span></td>
+                  <td class="col-date"><time datetime="2026-12-27">27 Dec 2026</time></td>
+                  <td class="col-action"><button class="add-refill-btn" type="button" data-add-med="Telmisartan 40 mg">+ Refill</button></td>
+                </tr>
+                <tr data-name="Atorvastatin 10 mg" data-status="out" data-cat="bp-heart" data-focus="thyroid-heart">
+                  <th scope="row">Atorvastatin 10 mg<span class="med-meta">Cholesterol. Prescription needed</span></th>
+                  <td class="col-status"><span class="status-pill out">Out of stock</span></td>
+                  <td class="col-date"><time datetime="2026-12-24">24 Dec 2026</time></td>
+                  <td class="col-action"><button class="add-refill-btn" type="button" data-add-med="Atorvastatin 10 mg">+ Refill</button></td>
+                </tr>
+                <tr data-name="Levothyroxine 50 mcg" data-status="in" data-cat="thyroid-acidity" data-focus="thyroid-heart">
+                  <th scope="row">Levothyroxine 50 mcg<span class="med-meta">Thyroid. Prescription needed</span></th>
+                  <td class="col-status"><span class="status-pill ok">In stock</span></td>
+                  <td class="col-date"><time datetime="2026-12-28">28 Dec 2026</time></td>
+                  <td class="col-action"><button class="add-refill-btn" type="button" data-add-med="Levothyroxine 50 mcg">+ Refill</button></td>
+                </tr>
+                <tr data-name="Pantoprazole 40 mg" data-status="in" data-cat="thyroid-acidity" data-focus="everyday">
+                  <th scope="row">Pantoprazole 40 mg<span class="med-meta">Acidity. Prescription needed</span></th>
+                  <td class="col-status"><span class="status-pill ok">In stock</span></td>
+                  <td class="col-date"><time datetime="2026-12-29">29 Dec 2026</time></td>
+                  <td class="col-action"><button class="add-refill-btn" type="button" data-add-med="Pantoprazole 40 mg">+ Refill</button></td>
+                </tr>
+                <tr data-name="Paracetamol 500 mg" data-status="in" data-cat="everyday" data-focus="everyday">
+                  <th scope="row">Paracetamol 500 mg<span class="med-meta">Fever and pain</span></th>
+                  <td class="col-status"><span class="status-pill ok">In stock</span></td>
+                  <td class="col-date"><time datetime="2026-12-29">29 Dec 2026</time></td>
+                  <td class="col-action"><button class="add-refill-btn" type="button" data-add-med="Paracetamol 500 mg">+ Refill</button></td>
+                </tr>
+                <tr data-name="Cetirizine 10 mg" data-status="in" data-cat="everyday" data-focus="everyday">
+                  <th scope="row">Cetirizine 10 mg<span class="med-meta">Allergy</span></th>
+                  <td class="col-status"><span class="status-pill ok">In stock</span></td>
+                  <td class="col-date"><time datetime="2026-12-27">27 Dec 2026</time></td>
+                  <td class="col-action"><button class="add-refill-btn" type="button" data-add-med="Cetirizine 10 mg">+ Refill</button></td>
+                </tr>
+                <tr data-name="ORS sachet" data-status="in" data-cat="everyday" data-focus="everyday">
+                  <th scope="row">ORS sachet<span class="med-meta">Oral rehydration salts</span></th>
+                  <td class="col-status"><span class="status-pill ok">In stock</span></td>
+                  <td class="col-date"><time datetime="2026-12-28">28 Dec 2026</time></td>
+                  <td class="col-action"><button class="add-refill-btn" type="button" data-add-med="ORS sachet">+ Refill</button></td>
+                </tr>
+                <tr data-name="Calcium with vitamin D3" data-status="in" data-cat="everyday" data-focus="everyday">
+                  <th scope="row">Calcium with vitamin D3<span class="med-meta">Supplement</span></th>
+                  <td class="col-status"><span class="status-pill ok">In stock</span></td>
+                  <td class="col-date"><time datetime="2026-12-26">26 Dec 2026</time></td>
+                  <td class="col-action"><button class="add-refill-btn" type="button" data-add-med="Calcium with vitamin D3">+ Refill</button></td>
+                </tr>
+                <tr data-name="Vitamin B complex" data-status="out" data-cat="everyday" data-focus="everyday">
+                  <th scope="row">Vitamin B complex<span class="med-meta">Supplement</span></th>
+                  <td class="col-status"><span class="status-pill out">Out of stock</span></td>
+                  <td class="col-date"><time datetime="2026-12-23">23 Dec 2026</time></td>
+                  <td class="col-action"><button class="add-refill-btn" type="button" data-add-med="Vitamin B complex">+ Refill</button></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="empty-state" id="empty-state" hidden>
+            <h3>No match in the sample list</h3>
+            <p id="empty-text">You can still add this medicine straight to your refill note to check availability with Naresh Chemist.</p>
+            <div class="btn-row" style="justify-content: center;">
+              <button class="btn primary" type="button" id="empty-add-btn">Add to refill note</button>
+              <button class="btn subtle" type="button" id="empty-reset-btn">Reset filters</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band mist gutter" id="ask" data-solid="true">
+      <div class="container two-col">
+        <div>
+          <h2 class="section-title">Smart refill note &amp; reminder</h2>
+          <p class="section-lead">Build a clear WhatsApp note for your regular medicines and download an optional calendar reminder 3 days before your supply runs out.</p>
+
+          <div class="preview-card" aria-live="polite">
+            <h3 class="preview-title">Live refill preview</h3>
+            <div class="reminder-stats">
+              <div class="stat-box">
+                <span class="stat-label">Call to confirm by</span>
+                <span class="stat-value" id="stat-remind">Pick run-out date</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-label">Next cycle estimate</span>
+                <span class="stat-value" id="stat-next">Every 30 days</span>
+              </div>
+            </div>
+            <pre class="note-preview" id="note-preview"></pre>
+            <p class="reminder-note">Personal reminder only, not medical advice. Always follow your doctor's prescription.</p>
+          </div>
+        </div>
+
+        <form class="form-card" id="refill-form" novalidate>
+          <div class="field">
+            <label for="patient-name">Your name</label>
+            <input class="input" id="patient-name" type="text" autocomplete="name" placeholder="Enter your name" required>
+          </div>
+
+          <div class="field">
+            <div class="field-header">
+              <label for="med-list">Medicines and strengths</label>
+              <button class="field-action" type="button" id="clear-meds-btn">Clear list</button>
+            </div>
+            <textarea class="textarea" id="med-list" rows="4" placeholder="Example: Metformin 500 mg, Amlodipine 5 mg" required></textarea>
+          </div>
+
+          <div class="field">
+            <label for="runout-date">When will you run out?</label>
+            <input class="input" id="runout-date" type="date">
+          </div>
+
+          <div class="field">
+            <span class="field-label" id="cycle-label">Refill cycle</span>
+            <div class="cycle-group" role="group" aria-labelledby="cycle-label">
+              <button class="cycle-btn" type="button" data-cycle="15" aria-pressed="false">Every 15 days</button>
+              <button class="cycle-btn" type="button" data-cycle="30" aria-pressed="true">Every 30 days</button>
+              <button class="cycle-btn" type="button" data-cycle="60" aria-pressed="false">Every 60 days</button>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <a class="btn primary" id="wa-btn" href="https://wa.me/919219618860" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              <span>Open WhatsApp</span>
+            </a>
+            <button class="btn" id="copy-note-btn" type="button">Copy note</button>
+          </div>
+
+          <div class="form-actions" style="margin-top: 10px;">
+            <button class="btn subtle" id="ics-btn" type="button">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M12 14v4M10 16h4"/></svg>
+              <span>Add Calendar Reminder (.ics)</span>
+            </button>
+          </div>
+
+          <p class="form-disclaimer">Nothing is sent until you tap Send inside WhatsApp, and nothing is reserved until the store confirms availability.</p>
+          <textarea class="textarea" id="copy-fallback" rows="3" aria-label="Selectable refill note" readonly hidden style="margin-top: 12px;"></textarea>
+        </form>
+      </div>
+    </section>
+
+    <section class="band gutter" id="contact" data-solid="true">
+      <div class="container two-col">
+        <div>
+          <h2 class="section-title">Visit or call</h2>
+          <p class="section-lead">832/839 A, near Jai Hind Hotel, Sadar Bazar, Agra Cantt, Idgah Colony, Agra, Uttar Pradesh 282001</p>
+          <div class="phone-display" id="phone-text">+91 92196 18860</div>
+          <div class="btn-row">
+            <a class="btn primary" href="tel:+919219618860">Call now</a>
+            <button class="btn" id="copy-phone-btn" type="button">Copy number</button>
+            <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Naresh+Chemist+near+Jai+Hind+Hotel+Sadar+Bazar+Agra+Cantt" target="_blank" rel="noopener">Get directions</a>
+            <button class="btn subtle" type="button" data-open-qr>Preview QR standee</button>
+          </div>
+        </div>
+
+        <div class="visit-card">
+          <h3>Before you visit</h3>
+          <ul class="visit-list">
+            <li>Bring your current prescription or photo for regular and chronic medicines.</li>
+            <li>Call +91 92196 18860 to confirm opening hours and same-day stock availability.</li>
+            <li>A WhatsApp note speeds up checking, but items are held only after confirmation.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer gutter">
+    <div class="footer-inner">
+      <span class="footer-brand">Naresh Chemist, Sadar Bazar</span>
+      <span>Design preview. Store details come from public directory listings and require owner confirmation. Sample medicine list and 3D organiser are illustrative only.</span>
+    </div>
+  </footer>
+
+  <nav class="mobile-bar" aria-label="Quick actions">
+    <a href="tel:+919219618860">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <span>Call</span>
+    </a>
+    <a href="#stock">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+      <span>Stock</span>
+    </a>
+    <a class="primary-mobile" href="#ask">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+      <span>Refill</span>
+    </a>
+  </nav>
+
+  <div class="toast-region" aria-live="polite" aria-atomic="true">
+    <div class="toast" id="toast" role="status" hidden>
+      <span class="toast-dot" aria-hidden="true"></span>
+      <span id="toast-msg"></span>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="qr-modal" role="dialog" aria-modal="true" aria-labelledby="qr-modal-title" hidden>
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <h2 id="qr-modal-title">QR Counter Standee</h2>
+        <button class="icon-close" type="button" id="qr-close-btn" aria-label="Close QR preview">&times;</button>
+      </div>
+      <div class="standee-card">
+        <div class="standee-top">
+          <h3>Naresh Chemist</h3>
+          <p>Regular &amp; Chronic Prescriptions</p>
+        </div>
+        <div class="standee-body">
+          <div class="qr-frame" id="qr-frame">
+            <img id="qr-img" width="190" height="190" alt="QR code to open WhatsApp refill note for Naresh Chemist" src="https://api.qrserver.com/v1/create-qr-code/?size=220x220&amp;data=https%3A%2F%2Fwa.me%2F919219618860%3Ftext%3DHello%2520Naresh%2520Chemist%252C%2520I%2520need%2520a%2520refill.">
+            <div class="qr-fallback" id="qr-fallback" hidden>
+              <span>QR preview unavailable offline</span>
+              <small>WhatsApp link: wa.me/919219618860</small>
+            </div>
+          </div>
+          <p class="standee-cta">Scan to send a WhatsApp refill note</p>
+          <p class="standee-phone">+91 92196 18860</p>
+          <p class="standee-addr">832/839 A, near Jai Hind Hotel, Sadar Bazar, Agra Cantt, Idgah Colony, Agra, Uttar Pradesh 282001</p>
+        </div>
+      </div>
+      <p class="standee-legal">Verify printed drug licence details, pharmacist name, and display specifications with your District Drug Inspector before counter placement.</p>
+      <div class="modal-actions">
+        <button class="btn primary" type="button" id="qr-print-btn">Print card</button>
+        <button class="btn" type="button" id="qr-done-btn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script>
+    (function () {
+      'use strict';
+
+      var PHONE_RAW = '+919219618860';
+      var PHONE_WA = '919219618860';
+      var ADDRESS_TEXT = '832/839 A, near Jai Hind Hotel, Sadar Bazar, Agra Cantt, Idgah Colony, Agra, Uttar Pradesh 282001';
+      var FLOOR = -1.6;
+      var DIST = 12.5;
+      var FIT = 0.95;
+      var CAMY = 6.7;
+
+      var byId = function (id) { return document.getElementById(id); };
+      var scenes = Array.prototype.slice.call(document.querySelectorAll('.scene'));
+      var railDots = Array.prototype.slice.call(document.querySelectorAll('.rail-dot'));
+      var stageEl = byId('stage');
+      var sceneRail = byId('scene-rail');
+      var progressBar = byId('progress-bar');
+
+      /* Toast notifications */
+      var toastEl = byId('toast');
+      var toastMsg = byId('toast-msg');
+      var toastTimer = null;
+      var toastHideTimer = null;
+
+      function showToast(message, isError) {
+        if (!toastEl || !toastMsg) return;
+        clearTimeout(toastTimer);
+        clearTimeout(toastHideTimer);
+        toastMsg.textContent = message;
+        toastEl.classList.toggle('is-error', Boolean(isError));
+        toastEl.hidden = false;
+        requestAnimationFrame(function () {
+          toastEl.classList.add('is-open');
+        });
+        toastTimer = setTimeout(function () {
+          toastEl.classList.remove('is-open');
+          toastHideTimer = setTimeout(function () {
+            toastEl.hidden = true;
+          }, 230);
+        }, 2800);
+      }
+
+      /* Safe clipboard helper */
+      function copyText(text, successMsg, fallbackEl) {
+        var fail = function () {
+          if (fallbackEl) {
+            fallbackEl.hidden = false;
+            fallbackEl.value = text;
+            fallbackEl.select();
+          } else {
+            var phoneNode = byId('phone-text');
+            if (phoneNode && window.getSelection) {
+              window.getSelection().selectAllChildren(phoneNode);
+            }
+          }
+          showToast('Text selected. Press copy to save.');
+        };
+
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(function () {
+            showToast(successMsg);
+          }, fail);
+        } else {
+          fail();
+        }
+      }
+
+      /* Update scroll progress hairline (called from rAF loop, zero scroll listeners) */
+      function updateScrollProgress() {
+        if (!progressBar) return;
+        var doc = document.documentElement;
+        var maxScroll = Math.max(1, doc.scrollHeight - window.innerHeight);
+        var ratio = Math.min(1, Math.max(0, window.scrollY / maxScroll));
+        progressBar.style.transform = 'scaleX(' + ratio.toFixed(4) + ')';
+      }
+
+      /* IntersectionObserver for canvas fade + active scene dots */
+      var solidVisible = new Set();
+      var solidSections = Array.prototype.slice.call(document.querySelectorAll('[data-solid="true"]'));
+      if ('IntersectionObserver' in window) {
+        var solidObserver = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              solidVisible.add(entry.target);
+            } else {
+              solidVisible.delete(entry.target);
+            }
+          });
+          var inSolid = solidVisible.size > 0;
+          if (stageEl) stageEl.classList.toggle('is-dimmed', inSolid);
+          if (sceneRail) sceneRail.classList.toggle('is-hidden', inSolid);
+        }, {
+          rootMargin: '-38% 0px -38% 0px',
+          threshold: 0
+        });
+        solidSections.forEach(function (el) { solidObserver.observe(el); });
+
+        var sceneObserver = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              var idx = entry.target.getAttribute('data-scene');
+              railDots.forEach(function (dot) {
+                if (dot.getAttribute('data-scene-index') === idx) {
+                  dot.setAttribute('aria-current', 'true');
+                } else {
+                  dot.removeAttribute('aria-current');
+                }
+              });
+            }
+          });
+        }, {
+          rootMargin: '-40% 0px -40% 0px',
+          threshold: 0
+        });
+        scenes.forEach(function (s) { sceneObserver.observe(s); });
+      }
+
+      railDots.forEach(function (dot) {
+        dot.addEventListener('click', function () {
+          var idx = parseInt(dot.getAttribute('data-scene-index'), 10);
+          if (scenes[idx]) {
+            scenes[idx].scrollIntoView({ behavior: 'smooth', block: 'center' });
+          }
+        });
+      });
+
+      /* Bespoke Three.js 7-Day Weekly Pill Organiser (MON-SUN) */
+      (function initScene() {
+        var startFallbackLoop = function () {
+          function tick() {
+            updateScrollProgress();
+            requestAnimationFrame(tick);
+          }
+          requestAnimationFrame(tick);
+        };
+
+        if (!window.THREE || !stageEl) {
+          if (stageEl) stageEl.hidden = true;
+          startFallbackLoop();
+          return;
+        }
+
+        var R;
+        try {
+          R = new THREE.WebGLRenderer({ canvas: stageEl, antialias: true });
+        } catch (err) {
+          stageEl.hidden = true;
+          startFallbackLoop();
+          return;
+        }
+
+        var T = THREE;
+        var still = window.matchMedia('(prefers-reduced-motion: reduce)');
+        R.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.75));
+        R.outputEncoding = T.sRGBEncoding;
+        R.shadowMap.enabled = true;
+        R.shadowMap.type = T.PCFSoftShadowMap;
+
+        var S = new T.Scene();
+        S.background = new T.Color(0xffffff);
+        var cam = new T.PerspectiveCamera(32, 1, 0.1, 100);
+        S.add(new T.HemisphereLight(0xffffff, 0xc9d0de, 0.62));
+        var sun = new T.DirectionalLight(0xffffff, 0.5);
+        sun.position.set(5, 9, 7);
+        sun.castShadow = true;
+        sun.shadow.mapSize.set(1024, 1024);
+        Object.assign(sun.shadow.camera, { left: -9, right: 9, top: 9, bottom: -9 });
+        S.add(sun);
+
+        var col = function (c) { return new T.Color(c).convertSRGBToLinear(); };
+        var mat = function (c, r, m, x) {
+          return new T.MeshStandardMaterial(Object.assign({
+            color: col(c),
+            roughness: r === undefined ? 0.45 : r,
+            metalness: m || 0
+          }, x || {}));
+        };
+
+        function mesh(geom, material, parent, x, y, z) {
+          var o = new T.Mesh(geom, material);
+          o.position.set(x || 0, y || 0, z || 0);
+          o.castShadow = true;
+          o.receiveShadow = true;
+          parent.add(o);
+          return o;
+        }
+
+        function canvasTex(w, h, draw) {
+          var c = document.createElement('canvas');
+          c.width = w;
+          c.height = h;
+          draw(c.getContext('2d'));
+          var t = new T.CanvasTexture(c);
+          t.encoding = T.sRGBEncoding;
+          t.anisotropy = 8;
+          return t;
+        }
+
+        var floor = mesh(new T.PlaneGeometry(80, 80), new T.ShadowMaterial({ opacity: 0.1 }), S, 0, FLOOR, 0);
+        floor.rotation.x = -Math.PI / 2;
+        floor.castShadow = false;
+
+        var ease = function (k) {
+          return k <= 0 ? 0 : k >= 1 ? 1 : k * k * (3 - 2 * k);
+        };
+
+        var g = new T.Group();
+        S.add(g);
+        var days = ['MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT', 'SUN'];
+        var tone = ['#0b6e79', '#17848f', '#2c9da6', '#52b5bc', '#7ecad0', '#d94f3d', '#e67e6f'];
+        var lids = [];
+        var pills = [];
+
+        days.forEach(function (d, i) {
+          var c = new T.Group();
+          c.position.set((i - 3) * 1.02, 0, 0);
+          g.add(c);
+          var m = mat(tone[i], 0.35);
+          mesh(new T.BoxGeometry(0.94, 0.12, 1.5), m, c, 0, -0.5, 0);
+          [[-0.44, 0, 0.06, 1.5], [0.44, 0, 0.06, 1.5]].forEach(function (a) {
+            mesh(new T.BoxGeometry(a[2], 0.55, a[3]), m, c, a[0], -0.22, a[1]);
+          });
+          [-0.72, 0.72].forEach(function (z) {
+            mesh(new T.BoxGeometry(0.94, 0.55, 0.06), m, c, 0, -0.22, z);
+          });
+
+          var h = new T.Group();
+          h.position.set(0, 0.09, -0.75);
+          c.add(h);
+          var lm = new T.MeshPhysicalMaterial({
+            color: col(tone[i]),
+            roughness: 0.15,
+            clearcoat: 1,
+            transparent: true,
+            opacity: 0.72
+          });
+          mesh(new T.BoxGeometry(0.94, 0.1, 1.5), lm, h, 0, 0, 0.75);
+          var tx = new T.Mesh(
+            new T.PlaneGeometry(0.8, 0.4),
+            new T.MeshBasicMaterial({
+              transparent: true,
+              map: canvasTex(256, 128, function (x) {
+                x.fillStyle = '#fff';
+                x.font = '800 76px sans-serif';
+                x.textAlign = 'center';
+                x.textBaseline = 'middle';
+                x.fillText(d, 128, 68);
+              })
+            })
+          );
+          tx.rotation.x = -Math.PI / 2;
+          tx.position.set(0, 0.056, 0.75);
+          h.add(tx);
+          lids.push(h);
+
+          [['#ffffff', -0.18, -0.3], ['#d94f3d', 0.16, 0.05], ['#f7c948', -0.1, 0.38]].forEach(function (a, j) {
+            var p = new T.Group();
+            if (j === 1) {
+              var cm = mat(a[0], 0.25);
+              var wm = mat('#ffffff', 0.25);
+              [[1, cm], [-1, wm]].forEach(function (pair) {
+                var s = pair[0];
+                var mm = pair[1];
+                mesh(new T.CylinderGeometry(0.13, 0.13, 0.22, 24), mm, p, 0, s * 0.11, 0);
+                mesh(new T.SphereGeometry(0.13, 24, 16), mm, p, 0, s * 0.22, 0);
+              });
+              p.rotation.z = 1.4;
+            } else {
+              mesh(new T.CylinderGeometry(0.19, 0.19, 0.11, 32), mat(a[0], 0.4), p);
+            }
+            c.add(p);
+            pills.push({ p: p, x: a[1], z: a[2], i: i, j: j });
+          });
+        });
+
+        function updateOrganiser(p, t) {
+          pills.forEach(function (o) {
+            var n = o.i * 3 + o.j;
+            var e = ease((p - 1) * 1.6 - n / 36);
+            o.p.position.set(
+              o.x,
+              -0.3 + (1 - e) * (3 + ((n * 7) % 11) * 0.22) + (e < 1 ? Math.sin(t * 1.4 + n) * 0.12 * (1 - e) : 0),
+              o.z
+            );
+            o.p.visible = p > 0.55;
+            o.p.rotation.x = (1 - e) * (n + t * 0.6);
+          });
+          lids.forEach(function (l, i) {
+            var open = ease(p * 1.6 - i * 0.08);
+            var shut = ease((p - 2.3) * 1.7 - i * 0.06);
+            l.rotation.x = -1.9 * open * (1 - shut);
+          });
+          g.rotation.y = -0.42 + Math.sin(t * 0.3) * 0.1 + ease(p - 2) * 0.42;
+        }
+
+        var w = 0;
+        var h = 0;
+        var cur = 0;
+        var last = 0;
+        var px = 0;
+
+        function size() {
+          w = window.innerWidth;
+          h = window.innerHeight;
+          R.setSize(w, h, false);
+          cam.aspect = w / h;
+          if (w >= 860) {
+            cam.setViewOffset(w, h, -w * 0.21, 0, w, h);
+          } else {
+            cam.setViewOffset(w, h, 0, h * 0.19, w, h);
+          }
+          cam.updateProjectionMatrix();
+        }
+
+        window.addEventListener('resize', size);
+        size();
+        window.addEventListener('pointermove', function (e) {
+          px = e.clientX / window.innerWidth - 0.5;
+        }, { passive: true });
+
+        function target() {
+          var c = window.scrollY + h / 2;
+          var mid = function (s) { return s.offsetTop + s.offsetHeight / 2; };
+          var i = 0;
+          while (i < scenes.length - 1 && c > mid(scenes[i + 1])) i++;
+          if (i >= scenes.length - 1) return i;
+          return i + ease((c - mid(scenes[i])) / (mid(scenes[i + 1]) - mid(scenes[i])));
+        }
+
+        function frame(ms) {
+          updateScrollProgress();
+          var t = ms / 1000;
+          var q = still.matches;
+          var dt = Math.min(0.5, t - (last || t));
+          last = t;
+          cur += (target() - cur) * (q ? 1 : 1 - Math.exp(-dt * 5));
+          var usable = (w >= 860 ? w * 0.52 : w) / h;
+          var d = DIST * Math.max(1, FIT / usable);
+          cam.position.set((q ? 0 : px) * 2.5, (CAMY * d) / DIST, d);
+          cam.lookAt(0, 0, 0);
+          updateOrganiser(cur, q ? 0 : t);
+          if (!stageEl.classList.contains('is-dimmed')) {
+            R.render(S, cam);
+          }
+          requestAnimationFrame(frame);
+        }
+
+        R.render(S, cam);
+        requestAnimationFrame(frame);
+      })();
+
+      /* Stock Filtering, Search & Refill Append */
+      var rows = Array.prototype.slice.call(document.querySelectorAll('#stock-body tr'));
+      var filterPills = Array.prototype.slice.call(document.querySelectorAll('#filter-pills .filter-pill'));
+      var searchInput = byId('stock-search');
+      var searchClear = byId('search-clear');
+      var resultCount = byId('result-count');
+      var emptyState = byId('empty-state');
+      var emptyText = byId('empty-text');
+      var emptyAddBtn = byId('empty-add-btn');
+      var emptyResetBtn = byId('empty-reset-btn');
+      var focusTag = byId('focus-tag');
+      var focusTagText = byId('focus-tag-text');
+      var focusTagClear = byId('focus-tag-clear');
+      var stockTableWrap = document.querySelector('.table-scroll');
+
+      var activeFilter = 'all';
+      var activeFocus = '';
+
+      function updatePillCounts() {
+        var counts = { all: rows.length, in: 0, out: 0, diabetes: 0, 'bp-heart': 0, 'thyroid-acidity': 0, everyday: 0 };
+        rows.forEach(function (r) {
+          var st = r.getAttribute('data-status');
+          var cat = r.getAttribute('data-cat');
+          if (counts[st] !== undefined) counts[st]++;
+          if (counts[cat] !== undefined) counts[cat]++;
+        });
+        Object.keys(counts).forEach(function (key) {
+          var node = document.querySelector('[data-count="' + key + '"]');
+          if (node) node.textContent = String(counts[key]);
+        });
+      }
+
+      function applyStockFilters() {
+        var query = searchInput.value.trim();
+        var qLower = query.toLowerCase();
+        searchClear.hidden = query.length === 0;
+        var visible = 0;
+
+        rows.forEach(function (r) {
+          var status = r.getAttribute('data-status');
+          var cat = r.getAttribute('data-cat');
+          var focus = r.getAttribute('data-focus');
+          var text = r.cells[0].textContent.toLowerCase();
+
+          var matchFilter = true;
+          if (activeFocus) {
+            matchFilter = focus === activeFocus;
+          } else if (activeFilter === 'in' || activeFilter === 'out') {
+            matchFilter = status === activeFilter;
+          } else if (activeFilter !== 'all') {
+            matchFilter = cat === activeFilter;
+          }
+
+          var matchSearch = qLower === '' || text.indexOf(qLower) !== -1;
+          var show = matchFilter && matchSearch;
+          r.hidden = !show;
+          if (show) visible++;
+        });
+
+        resultCount.textContent = 'Showing ' + visible + ' of ' + rows.length + ' sample items';
+        var noResults = visible === 0;
+        emptyState.hidden = !noResults;
+        stockTableWrap.hidden = noResults;
+
+        if (noResults && query) {
+          emptyText.textContent = 'No match for "' + query + '" in this sample list. Add it directly to your refill note to confirm with the counter.';
+          emptyAddBtn.textContent = 'Add "' + query + '" to refill note';
+        } else if (noResults) {
+          emptyText.textContent = 'No items match the current filters. Reset filters or enter the medicine directly in your refill note.';
+          emptyAddBtn.textContent = 'Go to refill note';
+        }
+      }
+
+      filterPills.forEach(function (pill) {
+        pill.addEventListener('click', function () {
+          activeFilter = pill.getAttribute('data-filter');
+          activeFocus = '';
+          focusTag.hidden = true;
+          filterPills.forEach(function (p) {
+            p.setAttribute('aria-pressed', String(p === pill));
+          });
+          applyStockFilters();
+        });
+      });
+
+      searchInput.addEventListener('input', applyStockFilters);
+
+      searchClear.addEventListener('click', function () {
+        searchInput.value = '';
+        searchInput.focus();
+        applyStockFilters();
+      });
+
+      focusTagClear.addEventListener('click', function () {
+        activeFocus = '';
+        activeFilter = 'all';
+        focusTag.hidden = true;
+        filterPills.forEach(function (p) {
+          p.setAttribute('aria-pressed', String(p.getAttribute('data-filter') === 'all'));
+        });
+        applyStockFilters();
+      });
+
+      emptyResetBtn.addEventListener('click', function () {
+        searchInput.value = '';
+        activeFocus = '';
+        activeFilter = 'all';
+        focusTag.hidden = true;
+        filterPills.forEach(function (p) {
+          p.setAttribute('aria-pressed', String(p.getAttribute('data-filter') === 'all'));
+        });
+        applyStockFilters();
+      });
+
+      /* Condition Focus chips from #about */
+      Array.prototype.slice.call(document.querySelectorAll('[data-focus-jump]')).forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          var key = chip.getAttribute('data-focus-jump');
+          var label = chip.getAttribute('data-focus-label');
+          searchInput.value = '';
+          activeFocus = key;
+          activeFilter = 'all';
+          filterPills.forEach(function (p) {
+            p.setAttribute('aria-pressed', 'false');
+          });
+          focusTagText.textContent = 'Focus: ' + label;
+          focusTag.hidden = false;
+          applyStockFilters();
+          var stockSec = byId('stock');
+          if (stockSec) stockSec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+      });
+
+      /* Refill Note & Smart Reminder Builder */
+      var nameInput = byId('patient-name');
+      var medInput = byId('med-list');
+      var dateInput = byId('runout-date');
+      var cycleBtns = Array.prototype.slice.call(document.querySelectorAll('[data-cycle]'));
+      var waBtn = byId('wa-btn');
+      var copyNoteBtn = byId('copy-note-btn');
+      var icsBtn = byId('ics-btn');
+      var clearMedsBtn = byId('clear-meds-btn');
+      var copyFallback = byId('copy-fallback');
+      var notePreview = byId('note-preview');
+      var statRemind = byId('stat-remind');
+      var statNext = byId('stat-next');
+
+      var refillCycleDays = 30;
+
+      function parseLocalDate(str) {
+        if (!str || !/^\d{4}-\d{2}-\d{2}$/.test(str)) return null;
+        var parts = str.split('-');
+        return new Date(Number(parts[0]), Number(parts[1]) - 1, Number(parts[2]));
+      }
+
+      function addDays(dateObj, days) {
+        var next = new Date(dateObj.getFullYear(), dateObj.getMonth(), dateObj.getDate() + days);
+        return next;
+      }
+
+      function formatHumanDate(dateObj) {
+        try {
+          return dateObj.toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' });
+        } catch (err) {
+          return dateObj.toDateString();
+        }
+      }
+
+      function formatIcsDate(dateObj) {
+        var y = String(dateObj.getFullYear());
+        var m = String(dateObj.getMonth() + 1).padStart(2, '0');
+        var d = String(dateObj.getDate()).padStart(2, '0');
+        return y + m + d;
+      }
+
+      function escapeIcsText(val) {
+        return String(val)
+          .replace(/\\/g, '\\\\')
+          .replace(/\r?\n/g, '\\n')
+          .replace(/;/g, '\\;')
+          .replace(/,/g, '\\,');
+      }
+
+      function buildRefillText() {
+        var name = nameInput.value.trim();
+        var meds = medInput.value.trim();
+        var runout = parseLocalDate(dateInput.value);
+        var lines = ['Hello Naresh Chemist, I need a prescription refill.'];
+        lines.push('Name: ' + (name || '[Your name]'));
+        lines.push('Medicines: ' + (meds || '[Medicines and strengths]'));
+        if (runout) {
+          lines.push('Run-out date: ' + formatHumanDate(runout));
+        }
+        lines.push('Typical refill cycle: Every ' + refillCycleDays + ' days');
+        lines.push('Please confirm availability and pickup time.');
+        return lines.join('\n');
+      }
+
+      function syncRefillRowButtons() {
+        var current = medInput.value.toLowerCase();
+        Array.prototype.slice.call(document.querySelectorAll('[data-add-med]')).forEach(function (btn) {
+          var medName = btn.getAttribute('data-add-med');
+          var inList = current.indexOf(medName.toLowerCase()) !== -1;
+          btn.classList.toggle('is-added', inList);
+          btn.textContent = inList ? 'Added' : '+ Refill';
+        });
+      }
+
+      function updateRefillPreview() {
+        var text = buildRefillText();
+        notePreview.textContent = text;
+        waBtn.href = 'https://wa.me/' + PHONE_WA + '?text=' + encodeURIComponent(text);
+
+        var runout = parseLocalDate(dateInput.value);
+        if (runout) {
+          var remindDate = addDays(runout, -3);
+          var today = new Date();
+          today.setHours(0, 0, 0, 0);
+          var nextCycleDate = addDays(runout, refillCycleDays);
+          statRemind.textContent = remindDate < today ? 'Today (call early)' : formatHumanDate(remindDate);
+          statNext.textContent = formatHumanDate(nextCycleDate);
+        } else {
+          statRemind.textContent = 'Pick run-out date';
+          statNext.textContent = 'Every ' + refillCycleDays + ' days';
+        }
+
+        syncRefillRowButtons();
+      }
+
+      function appendMedicine(medName) {
+        var clean = String(medName || '').trim();
+        if (!clean) return false;
+        var existing = medInput.value.trim();
+        var lines = existing ? existing.split(/\r?\n/).map(function (l) { return l.trim(); }).filter(Boolean) : [];
+        var already = lines.some(function (l) { return l.toLowerCase() === clean.toLowerCase(); });
+        if (already) {
+          showToast(clean + ' is already in your refill note.');
+          return false;
+        }
+        lines.push(clean);
+        medInput.value = lines.join('\n');
+        updateRefillPreview();
+        showToast('Added ' + clean + ' to refill note.');
+        return true;
+      }
+
+      Array.prototype.slice.call(document.querySelectorAll('[data-add-med]')).forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          appendMedicine(btn.getAttribute('data-add-med'));
+        });
+      });
+
+      emptyAddBtn.addEventListener('click', function () {
+        var query = searchInput.value.trim();
+        if (query) {
+          appendMedicine(query);
+        }
+        var askSec = byId('ask');
+        if (askSec) askSec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        medInput.focus({ preventScroll: true });
+      });
+
+      clearMedsBtn.addEventListener('click', function () {
+        if (!medInput.value.trim()) return;
+        medInput.value = '';
+        updateRefillPreview();
+        showToast('Refill list cleared.');
+      });
+
+      cycleBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          refillCycleDays = parseInt(btn.getAttribute('data-cycle'), 10);
+          cycleBtns.forEach(function (b) {
+            b.setAttribute('aria-pressed', String(b === btn));
+          });
+          updateRefillPreview();
+        });
+      });
+
+      nameInput.addEventListener('input', updateRefillPreview);
+      medInput.addEventListener('input', updateRefillPreview);
+      dateInput.addEventListener('input', updateRefillPreview);
+
+      waBtn.addEventListener('click', function (e) {
+        if (!nameInput.value.trim()) {
+          e.preventDefault();
+          nameInput.focus();
+          showToast('Please enter your name first.', true);
+          return;
+        }
+        if (!medInput.value.trim()) {
+          e.preventDefault();
+          medInput.focus();
+          showToast('Please add at least one medicine.', true);
+          return;
+        }
+        waBtn.href = 'https://wa.me/' + PHONE_WA + '?text=' + encodeURIComponent(buildRefillText());
+      });
+
+      copyNoteBtn.addEventListener('click', function () {
+        copyText(buildRefillText(), 'Refill note copied.', copyFallback);
+      });
+
+      icsBtn.addEventListener('click', function () {
+        var runout = parseLocalDate(dateInput.value);
+        var eventDate;
+        if (runout) {
+          eventDate = addDays(runout, -3);
+          var today = new Date();
+          today.setHours(0, 0, 0, 0);
+          if (eventDate < today) {
+            eventDate = today;
+          }
+        } else {
+          eventDate = addDays(new Date(), Math.max(1, refillCycleDays - 3));
+        }
+
+        var nextDate = addDays(eventDate, 1);
+        var medsSummary = medInput.value.trim() ? medInput.value.trim().replace(/\r?\n/g, ', ') : 'Regular prescription medicines';
+        var descLines = [
+          'Personal refill reminder (not medical advice).',
+          'Medicines: ' + medsSummary,
+          'Call Naresh Chemist: +91 92196 18860',
+          'Address: ' + ADDRESS_TEXT,
+          'Refill cycle: Every ' + refillCycleDays + ' days.'
+        ];
+
+        var stamp = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d+Z$/, 'Z');
+        var uid = 'naresh-refill-' + formatIcsDate(eventDate) + '-' + refillCycleDays + '@nareshchemist.local';
+
+        var ics = [
+          'BEGIN:VCALENDAR',
+          'VERSION:2.0',
+          'PRODID:-//Naresh Chemist//Refill Reminder//EN',
+          'CALSCALE:GREGORIAN',
+          'METHOD:PUBLISH',
+          'BEGIN:VEVENT',
+          'UID:' + uid,
+          'DTSTAMP:' + stamp,
+          'DTSTART;VALUE=DATE:' + formatIcsDate(eventDate),
+          'DTEND;VALUE=DATE:' + formatIcsDate(nextDate),
+          'SUMMARY:' + escapeIcsText('Call Naresh Chemist for medicine refill'),
+          'LOCATION:' + escapeIcsText('Naresh Chemist, ' + ADDRESS_TEXT),
+          'DESCRIPTION:' + escapeIcsText(descLines.join('\n')),
+          'BEGIN:VALARM',
+          'TRIGGER:PT9H',
+          'ACTION:DISPLAY',
+          'DESCRIPTION:' + escapeIcsText('Medicine refill reminder: call Naresh Chemist (+91 92196 18860)'),
+          'END:VALARM',
+          'END:VEVENT',
+          'END:VCALENDAR'
+        ].join('\r\n');
+
+        var blob = new Blob([ics], { type: 'text/calendar;charset=utf-8' });
+        var url = URL.createObjectURL(blob);
+        var a = document.createElement('a');
+        a.href = url;
+        a.download = 'naresh-chemist-refill-' + formatIcsDate(eventDate) + '.ics';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+        showToast('Calendar reminder downloaded for ' + formatHumanDate(eventDate) + '.');
+      });
+
+      /* Copy Phone Button */
+      byId('copy-phone-btn').addEventListener('click', function () {
+        copyText(PHONE_RAW, 'Phone number copied.');
+      });
+
+      /* QR Counter Standee Modal */
+      var qrModal = byId('qr-modal');
+      var qrCloseBtn = byId('qr-close-btn');
+      var qrDoneBtn = byId('qr-done-btn');
+      var qrPrintBtn = byId('qr-print-btn');
+      var qrImg = byId('qr-img');
+      var qrFallback = byId('qr-fallback');
+      var lastTrigger = null;
+
+      if (qrImg && qrFallback) {
+        qrImg.addEventListener('error', function () {
+          qrImg.hidden = true;
+          qrFallback.hidden = false;
+        });
+      }
+
+      function openQrModal(trigger) {
+        lastTrigger = trigger || null;
+        qrModal.hidden = false;
+        requestAnimationFrame(function () {
+          qrModal.classList.add('is-open');
+          qrCloseBtn.focus();
+        });
+      }
+
+      function closeQrModal() {
+        qrModal.classList.remove('is-open');
+        setTimeout(function () {
+          qrModal.hidden = true;
+          if (lastTrigger) lastTrigger.focus();
+        }, 210);
+      }
+
+      Array.prototype.slice.call(document.querySelectorAll('[data-open-qr]')).forEach(function (btn) {
+        btn.addEventListener('click', function () { openQrModal(btn); });
+      });
+
+      qrCloseBtn.addEventListener('click', closeQrModal);
+      qrDoneBtn.addEventListener('click', closeQrModal);
+      qrPrintBtn.addEventListener('click', function () { window.print(); });
+
+      qrModal.addEventListener('click', function (e) {
+        if (e.target === qrModal) closeQrModal();
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && !qrModal.hidden) {
+          closeQrModal();
+        }
+      });
+
+      /* Initial setup */
+      updatePillCounts();
+      applyStockFilters();
+      updateRefillPreview();
+    })();
+  </script>
+</body>
+</html>
