@@ -1794,6 +1794,297 @@
         display: none !important;
       }
     }
+    /* Hero Instant Search Bar (Capsule / PillPack pattern) */
+    .hero-search {
+      display: flex;
+      gap: 8px;
+      margin: 0 0 16px;
+    }
+
+    .hero-search-input {
+      flex: 1 1 auto;
+      min-width: 0;
+      min-height: 44px;
+      padding: 0 14px;
+      border: 1px solid #9dc4ca;
+      border-radius: var(--r-input);
+      background: #ffffff;
+      color: var(--ink);
+      font: 400 15px var(--font-body);
+      transition: border-color 160ms var(--ease-out), box-shadow 160ms var(--ease-out);
+    }
+
+    .hero-search-input::placeholder {
+      color: #537177;
+    }
+
+    .hero-search-input:focus-visible {
+      outline: 2px solid var(--teal);
+      outline-offset: 1px;
+      border-color: var(--teal);
+    }
+
+    .hero-search-btn {
+      flex: 0 0 auto;
+      min-height: 44px;
+      padding: 0 16px;
+      border: 1px solid var(--teal);
+      border-radius: var(--r-card);
+      background: #e3f3f5;
+      color: var(--ink);
+      font: 700 14px var(--font-body);
+      cursor: pointer;
+      white-space: nowrap;
+      transition: transform 140ms var(--ease-out), background-color 160ms var(--ease-out), color 160ms var(--ease-out);
+    }
+
+    .hero-search-btn:active {
+      transform: scale(0.97);
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .hero-search-btn:hover {
+        background: var(--teal);
+        color: #ffffff;
+      }
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    /* Pharmacist-on-Duty Trust Banner */
+    .pharmacist-card {
+      position: relative;
+      overflow: hidden;
+      margin-top: 32px;
+      padding: 24px;
+      border-radius: var(--r-card);
+      background: #ffffff;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-soft);
+      display: grid;
+      grid-template-columns: auto minmax(0, 1fr);
+      gap: 20px;
+      align-items: center;
+    }
+
+    .pharmacist-card::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 4px;
+      background: linear-gradient(180deg, var(--teal) 0%, var(--coral) 100%);
+    }
+
+    .pharmacist-avatar {
+      width: 78px;
+      height: 78px;
+      border-radius: var(--r-card);
+      background: var(--mist);
+      border: 1px dashed #8cb8be;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      color: var(--slate);
+      text-align: center;
+      padding: 6px;
+    }
+
+    .pharmacist-avatar svg {
+      width: 24px;
+      height: 24px;
+    }
+
+    .pharmacist-avatar span {
+      font-size: 10px;
+      font-weight: 600;
+      line-height: 1.15;
+    }
+
+    .pharmacist-body {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .pharmacist-meta {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .pharmacist-item {
+      padding: 10px 12px;
+      background: var(--mist);
+      border: 1px solid var(--border);
+      border-radius: var(--r-input);
+    }
+
+    .pharmacist-k {
+      display: block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--slate);
+      margin-bottom: 3px;
+    }
+
+    .pharmacist-v {
+      display: block;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .pharmacist-note {
+      margin: 0;
+      font-size: 14px;
+      color: var(--slate);
+    }
+
+    @media (max-width: 767px) {
+      .pharmacist-card {
+        grid-template-columns: 1fr;
+        gap: 14px;
+      }
+
+      .pharmacist-meta {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* 3-Column How Monthly Refills Work Strip */
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .process-card {
+      padding: 24px;
+      background: var(--mist);
+      border: 1px solid var(--border);
+      border-radius: var(--r-card);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .process-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: var(--r-input);
+      background: #ffffff;
+      border: 1px solid var(--border);
+      color: var(--teal);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .process-icon svg {
+      width: 20px;
+      height: 20px;
+    }
+
+    .process-card h3 {
+      margin: 2px 0 0;
+      font-family: var(--font-head);
+      font-size: 18px;
+      color: var(--ink);
+      letter-spacing: -0.015em;
+    }
+
+    .process-card p {
+      margin: 0;
+      font-size: 14.5px;
+      line-height: 1.55;
+      color: var(--slate);
+    }
+
+    @media (max-width: 767px) {
+      .process-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* Accessible FAQ Accordion */
+    .faq-list {
+      display: grid;
+      gap: 12px;
+      max-width: 820px;
+    }
+
+    .faq-item {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--r-card);
+      overflow: hidden;
+    }
+
+    .faq-item summary {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 18px 20px;
+      font-family: var(--font-head);
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--ink);
+      cursor: pointer;
+      transition: background-color 160ms var(--ease-out);
+    }
+
+    .faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-item summary:active {
+      transform: scale(0.99);
+    }
+
+    .faq-chevron {
+      flex: 0 0 auto;
+      width: 18px;
+      height: 18px;
+      color: var(--teal);
+      transition: transform 220ms var(--ease-out);
+    }
+
+    .faq-item[open] .faq-chevron {
+      transform: rotate(180deg);
+    }
+
+    .faq-body {
+      padding: 0 20px 18px;
+      font-size: 15px;
+      line-height: 1.6;
+      color: var(--slate);
+      margin: 0;
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .faq-item summary:hover {
+        background: var(--mist);
+      }
+    }
   </style>
 </head>
 <body>
@@ -1835,6 +2126,11 @@
         <div class="scene-card">
           <h1>Your Sadar Bazar chemist</h1>
           <p>Near Jai Hind Hotel, Agra Cantt. A familiar counter for regular, chronic, and urgent prescriptions.</p>
+          <form class="hero-search" id="hero-search-form" role="search">
+            <label class="sr-only" for="hero-search-input">Search regular medicine</label>
+            <input class="hero-search-input" id="hero-search-input" type="search" placeholder="Search regular medicine..." autocomplete="off">
+            <button class="hero-search-btn" type="submit">Check</button>
+          </form>
           <div class="btn-row">
             <a class="btn primary" href="#ask">Start refill note</a>
             <a class="btn" href="#stock">Check stock</a>
@@ -1941,9 +2237,67 @@
           </div>
         </div>
       </div>
+
+      <div class="container">
+        <div class="pharmacist-card" aria-label="Registered pharmacist details">
+          <div class="pharmacist-avatar" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-6 8-6s8 2 8 6"/></svg>
+            <span>Photo added on go-live</span>
+          </div>
+          <div class="pharmacist-body">
+            <div class="pharmacist-meta">
+              <div class="pharmacist-item">
+                <span class="pharmacist-k">Pharmacist-in-Charge</span>
+                <span class="pharmacist-v">Pending verification</span>
+              </div>
+              <div class="pharmacist-item">
+                <span class="pharmacist-k">UPPC Reg. No.</span>
+                <span class="pharmacist-v">Pending verification</span>
+              </div>
+              <div class="pharmacist-item">
+                <span class="pharmacist-k">Duty Hours</span>
+                <span class="pharmacist-v">Call to confirm</span>
+              </div>
+            </div>
+            <p class="pharmacist-note">Every repeat and chronic prescription is checked by a registered pharmacist before dispensing.</p>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <section class="band gutter" id="stock" data-solid="true">
+    <section class="band gutter" id="how" data-solid="true">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">How monthly refills work</h2>
+          <p class="section-lead">Plan ongoing prescriptions calmly so you never run short at the last minute.</p>
+        </div>
+        <div class="process-grid">
+          <article class="process-card">
+            <span class="process-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
+            </span>
+            <h3>Select regular medicines</h3>
+            <p>Tap + Refill from the stock list or enter your ongoing prescription names and strengths.</p>
+          </article>
+          <article class="process-card">
+            <span class="process-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+            </span>
+            <h3>Set a refill reminder</h3>
+            <p>Pick your run-out date and download a personal .ics calendar reminder 3 days early.</p>
+          </article>
+          <article class="process-card">
+            <span class="process-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </span>
+            <h3>Confirm before pickup</h3>
+            <p>Send your WhatsApp note a few days early so the counter confirms availability before you travel.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band mist gutter" id="stock" data-solid="true">
       <div class="container">
         <div class="section-head">
           <h2 class="section-title">Sample medicine stock</h2>
@@ -2077,7 +2431,7 @@
       </div>
     </section>
 
-    <section class="band mist gutter" id="ask" data-solid="true">
+    <section class="band gutter" id="ask" data-solid="true">
       <div class="container two-col">
         <div>
           <h2 class="section-title">Smart refill note &amp; reminder</h2>
@@ -2146,6 +2500,45 @@
           <p class="form-disclaimer">Nothing is sent until you tap Send inside WhatsApp, and nothing is reserved until the store confirms availability.</p>
           <textarea class="textarea" id="copy-fallback" rows="3" aria-label="Selectable refill note" readonly hidden style="margin-top: 12px;"></textarea>
         </form>
+      </div>
+    </section>
+
+    <section class="band mist gutter" id="faq" data-solid="true">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">Common questions</h2>
+          <p class="section-lead">Practical answers for regular prescription refills at Naresh Chemist.</p>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>
+              <span>How does the calendar refill reminder work?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </summary>
+            <p class="faq-body">Pick your estimated run-out date and select Add Calendar Reminder (.ics). Your phone or laptop calendar saves a private reminder 3 days earlier so you can call or message the counter in time. Nothing is uploaded to any server.</p>
+          </details>
+          <details class="faq-item">
+            <summary>
+              <span>Does sending a refill note reserve my medicines?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </summary>
+            <p class="faq-body">No. Sending a WhatsApp note only helps the team check stock quickly. Medicines are set aside only after the counter confirms availability directly with you.</p>
+          </details>
+          <details class="faq-item">
+            <summary>
+              <span>Do I need a valid prescription for diabetes, BP, or thyroid medicines?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </summary>
+            <p class="faq-body">Yes. Bring or show a valid doctor's prescription at pickup. The registered pharmacist checks every prescription medicine before dispensing.</p>
+          </details>
+          <details class="faq-item">
+            <summary>
+              <span>Is the stock list live and are licence numbers verified?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </summary>
+            <p class="faq-body">No, this is a design preview. The 12 medicines shown are sample items and the drug licence, GSTIN, and UPPC registration details remain marked pending until confirmed directly by the store owner.</p>
+          </details>
+        </div>
       </div>
     </section>
 
@@ -2675,6 +3068,35 @@
       });
 
       searchInput.addEventListener('input', applyStockFilters);
+
+      var heroSearchForm = byId('hero-search-form');
+      var heroSearchInput = byId('hero-search-input');
+      if (heroSearchForm && heroSearchInput) {
+        function resetToAllFilter() {
+          activeFilter = 'all';
+          activeFocus = '';
+          focusTag.hidden = true;
+          filterPills.forEach(function (p) {
+            p.setAttribute('aria-pressed', String(p.getAttribute('data-filter') === 'all'));
+          });
+        }
+        heroSearchInput.addEventListener('input', function () {
+          searchInput.value = heroSearchInput.value;
+          resetToAllFilter();
+          applyStockFilters();
+        });
+        heroSearchForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          searchInput.value = heroSearchInput.value.trim();
+          resetToAllFilter();
+          applyStockFilters();
+          var stockSec = byId('stock');
+          if (stockSec) {
+            var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            stockSec.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+          }
+        });
+      }
 
       searchClear.addEventListener('click', function () {
         searchInput.value = '';
